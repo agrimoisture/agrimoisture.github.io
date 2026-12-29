@@ -8,6 +8,3 @@ public/sitemap.xml
 *.log
 .agents/
 skills-lock.json
-
-.agents/
-skills-lock.json

@@ -15,19 +15,17 @@ updated: 2026-12-29
 
 牛肉麵是以牛肉、牛肉湯和麵條組成的麵食，在台灣是代表性的小吃之一。常見的分法是紅燒與清燉兩大派；紅燒之中，加了辣豆瓣醬的常被稱為「川味」牛肉麵。[1][2] 另外也有「紅肉白湯」的吃法，也就是紅燒的肉配清燉的湯。[1]
 
-本頁以「牛肉麵」為正名。
-
 - **同義寫法**：英文常寫作 Beef Noodle Soup。
-- **分類**：紅燒牛肉麵、清燉牛肉麵、川味牛肉麵、紅肉白湯是流派或吃法，不是另一道别名。[1][2]
-- **容易混淆的食物**：加州牛肉麵是川味牛肉麵傳到美國後的支線，和台灣這碗牛肉麵相關，但不是同一個別名。[9]
+- **分類**：紅燒牛肉麵、清燉牛肉麵、川味牛肉麵、紅肉白湯是流派或吃法。[1][2]
+- **容易混淆的食物**：加州牛肉麵是川味牛肉麵傳到美國後的支線。[9]
 
 牛肉麵常加的酸菜，見[酸菜](/dishes/pickled-mustard-greens/)。
 
-## 這頁先看這幾點
+## 重點
 
-- 牛肉麵的起源沒有定論；飲食史學者逯耀東認為川味紅燒牛肉麵是台灣獨創，可能出自岡山空軍眷村，這是轉引說法。
-- 2024 年牛肉自給率只有 4.71%，碗裡的牛肉多半不是台灣牛。
-- 實驗室用電鍋燉牛肉湯時，鮮味在第 5 小時最高；這是小型實驗模型，不能換算成牛肉麵應該燉幾小時。
+- 牛肉麵的起源沒有定論；依轉引，逯耀東認為川味紅燒牛肉麵是台灣獨創，可能出自岡山空軍眷村。[1][3]
+- 2024 年牛肉自給率只有 4.71%。[5]
+- 實驗室用電鍋燉牛肉湯時，鮮味在第 5 小時最高；這是小型實驗模型，不能換算成牛肉麵應該燉幾小時。[14]
 
 ## 關鍵事實
 
@@ -45,7 +43,7 @@ updated: 2026-12-29
 牛肉麵的起源沒有定論，但多條線索指向「川味紅燒」這個組合是在台灣完成的。
 
 - **成都的牛肉麵**：清代傅崇矩的《成都通覽》記載，一百多年前的成都街上已有牛肉麵，一碗十二文、十六文。[4] 這說明牛肉麵這種食物在四川早已存在，但不等於今天台灣的川味紅燒牛肉麵。
-- **岡山眷村說**：根據轉引（二手），逯耀東認為川味紅燒牛肉麵是台灣獨創，「可能」出自高雄岡山的空軍眷村。[1][3] 岡山也以豆瓣醬聞名，當地豆瓣以黃豆、辣椒為主，有的也加蠶豆。[6]
+- **岡山眷村說**：根據轉引，逯耀東認為川味紅燒牛肉麵是台灣獨創，「可能」出自高雄岡山的空軍眷村。[1][3] 岡山也以豆瓣醬聞名，當地豆瓣以黃豆、辣椒為主，有的也加蠶豆。[6]
 - **反方**：台北一家山東牛肉麵老店 1951 年就已開店，而岡山公認最早的牛肉麵店是 1962 年，時間上台北反而更早。[3]
 - **麵粉**：眷村的糧食配給，加上 1950 年代以麵粉換米的措施，讓麵食成為日常。[7][8]
 
@@ -69,7 +67,7 @@ updated: 2026-12-29
 
 ### 選哪一種肉？
 
-牛肉麵常用牛腱、牛肋條、牛腩這些運動量大、帶筋的部位。[11] 台北牛肉麵節的參賽規定也限定使用一般部位。[12] 一篇研究的摘要指出，帶筋的牛腱熬出的湯鮮味較強、口感較溫和；此處只讀到摘要。[13]
+牛肉麵常用牛腱、牛肋條、牛腩這些運動量大、帶筋的部位。[11] 台北牛肉麵節的參賽規定也限定使用一般部位。[12] 一篇研究的摘要指出，帶筋的牛腱熬出的湯鮮味較強、口感較溫和。[13]
 
 ### 豆瓣醬要多久？
 
@@ -85,7 +83,7 @@ updated: 2026-12-29
 
 ## 怎麼判斷一碗牛肉麵好不好？
 
-怎麼判斷一碗牛肉麵好不好：台北牛肉麵節鮮食組的評分中，「美味」占 70%，價格只占 5%。[12] 2024 年紅燒組評審長說：「紅燒牛肉麵的好壞，首重湯頭，再來是牛肉，後來才是麵條。」這是當年評審長的說法，不是每年固定的規則。[17]
+台北牛肉麵節鮮食組的評分中，「美味」占 70%，價格只占 5%。[12] 2024 年紅燒組評審長說：「紅燒牛肉麵的好壞，首重湯頭，再來是牛肉，後來才是麵條。」這是當年評審長的說法，不是每年固定的規則。[17]
 
 2005 年牛肉麵節官網的賞味文章提出幾個標準：[1]
 
@@ -136,7 +134,7 @@ updated: 2026-12-29
 
 本文內容整理自「AI呷飽沒」本系列已查核的腳本與各集公開說明欄所列資料。
 
-1. 2005 台北牛肉麵節官網〈牛肉麵，怎麼來的？〉（含「牛肉麵在臺北市的變遷」「關於牛肉麵的賞味學」；部分內容為轉引逯耀東，二手）。https://tbnf.com.tw/m_know.htm
+1. 2005 台北牛肉麵節官網〈牛肉麵，怎麼來的？〉（含「牛肉麵在臺北市的變遷」「關於牛肉麵的賞味學」）。https://tbnf.com.tw/m_know.htm
 2. 陳元慈（2018）〈牛肉麵 台北人的共同記憶〉，米其林指南台灣。https://guide.michelin.com/tw/zh_TW/article/features/Taiwanese-beef-noodles
 3. 魚夫（2023）〈撲朔迷離的台灣牛肉麵起源說〉，獨立評論＠天下。https://opinion.cw.com.tw/blog/profile/194/article/13287
 4. 傅崇矩《成都通覽》（清宣統年間），維基文庫。https://zh.wikisource.org/zh-hant/%E6%88%90%E9%83%BD%E9%80%9A%E8%A6%BD
@@ -148,7 +146,7 @@ updated: 2026-12-29
 10. 曾齡儀（2020）〈臺灣人本來不吃牛，牛肉湯如何成為代表臺南的食物之一？從小鎮醫生吳新榮的日記裡找答案〉，故事 StoryStudio。https://storystudio.tw/article/gushi/beef-soup-we-loved-only-50-years/
 11. 簡天才介紹（2021）〈牛肉部位與料理方式〉，農業知識入口網（原刊《鄉間4410》）。https://kmweb.moa.gov.tw/theme_data.php?id=62575&sub_theme=agri_life&theme=news
 12. 臺北市商業處〈2025臺北國際牛肉麵節「黑白大廚」鮮食組競賽簡章〉、〈2026臺北國際牛肉麵節「King of Taiwan 臺灣牛肉麵王全臺爭霸賽」鮮食組簡章〉（PDF）。https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MjAyNeiHuuWMl%2BWci%2Bmam%2BeJm%2BiCiem6teevgOOAjOm7keeZveWkp%2BW7muOAje%2B8jemurumjn%2Be1hOertuizveewoeeroOWPiuWgseWQjeihqC5wZGY%3D&u=LzAwMS9VcGxvYWQvNDA5L3JlbGZpbGUvMTAxNjIvOTQ0MDYxMC9mYjBjYjU0ZS02YjYzLTQ3YmQtYmQzYS1kMjE0ZjNhZTk1YmQucGRm ；https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=6ZmE5Lu2MS0yMDI26Ie65YyX5ZyL6Zqb54mb6IKJ6bq156%2BALemurumjn%2Be1hOertuizveewoeeroOWPiuWgseWQjeihqC5wZGY%3D&u=LzAwMS9VcGxvYWQvNDA5L3JlbGZpbGUvMzE4MTEvOTY2OTMyMy9iZDU5ZTA5MS0xYmZkLTQ0ZDctYjU0My04OWQ1ZDdjYTUyNWUucGRm
-13. 安部テル子、佐藤幸、玉田あかり、石井邦彥、築城文明（1997）〈牛すね肉スープ中の成分および味に及ぼすすじの効果〉《日本家政学会誌》48(11):1035–1039（只讀到英文摘要）。https://www.jstage.jst.go.jp/article/jhej1987/48/11/48_11_1035/_pdf
+13. 安部テル子、佐藤幸、玉田あかり、石井邦彥、築城文明（1997）〈牛すね肉スープ中の成分および味に及ぼすすじの効果〉《日本家政学会誌》48(11):1035–1039（英文摘要）。https://www.jstage.jst.go.jp/article/jhej1987/48/11/48_11_1035/_pdf
 14. Wang, L., Qiao, K., Duan, W., Zhang, Y.-Y., Xiao, J., Huang, Y.（2020）Comparison of taste components in stewed beef broth under different conditions by means of chemical analyzed. Food Science & Nutrition 8:955–964。https://pmc.ncbi.nlm.nih.gov/articles/PMC7020296/
 15. 食力 foodNEXT 編輯部（2017）〈麵條怎麼製作的？為什麼需要加鹽、加鹼？〉（葉安義受訪）。https://www.foodnext.net/science/additives/amendments/paper/4975367931
 16. 國立臺灣大學農藝學系〈觀點種子網：小麥〉（小麥品質、麵粉品質）。http://seed.agron.ntu.edu.tw/cropsci/wheat/wheatmil.htm
@@ -159,8 +157,8 @@ updated: 2026-12-29
 21. TVBS 新聞（2026-07-03）〈北市近60年牛肉麵漲價了！紅燒、清燉貴20元　「這原因」逼漲〉。https://news.tvbs.com.tw/life/3247912
 22. 知新聞（2025-05-22），連鎖牛肉麵品牌調漲價格報導。https://www.knews.com.tw/news/F7B981BEDB01B24E49CB1D6B91153CEA
 23. ETtoday 旅遊雲（2026-02-10），連鎖牛肉麵店漲價報導。https://travel.ettoday.net/article/3116604.htm
-24. 翁佳音、曹銘宗（2021）〈台灣人從何時開始吃牛肉？這個習慣可不是外省人帶來的〉，上報（摘自《吃的台灣史》，二手轉述）。https://www.upmedia.mg/tw/lifestyle/information/127492
+24. 翁佳音、曹銘宗（2021）〈台灣人從何時開始吃牛肉？這個習慣可不是外省人帶來的〉，上報（摘自《吃的台灣史》）。https://www.upmedia.mg/tw/lifestyle/information/127492
 25. 農業部食農教育資訊整合平臺〈臺灣農產地圖：牛肉｜在地特色：善化牛肉〉。https://fae.moa.gov.tw/map/food_item.php?local_id=261&type=AS02
-26. 孫寅瑞（2001）《牛肉成為台灣漢人副食品的歷史觀察》，國立中央大學歷史研究所碩士論文（只讀到摘要）。https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22089NCU00493007%22.&searchmode=basic
+26. 孫寅瑞（2001）《牛肉成為台灣漢人副食品的歷史觀察》，國立中央大學歷史研究所碩士論文（摘要）。https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22089NCU00493007%22.&searchmode=basic
 27. 戴珮珊（2009）〈「臺灣黃牛」品種登記核准公告簡介〉，農業部。https://www.moa.gov.tw/ws.php?id=20482
 28. 陳林幸虹（2021）〈尋找「正港」台灣黃牛 鑑定技術出爐〉，中央廣播電臺 Rti。https://archive.news.rti.org.tw/news/view/id/2091575
