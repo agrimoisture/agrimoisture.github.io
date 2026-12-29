@@ -6,3 +6,5 @@ public/robots.txt
 public/sitemap.xml
 .DS_Store
 *.log
+.agents/
+skills-lock.json

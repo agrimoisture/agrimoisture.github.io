@@ -62,9 +62,9 @@ const nav = [
     {published && <meta property="article:published_time" content={published} />}
     {modified && <meta property="article:modified_time" content={modified} />}
     <link rel="icon" href="/images/show-cover.jpg" />
-    {jsonLd && (
-      <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")} />
-    )}
+    {jsonLd && (Array.isArray(jsonLd) ? jsonLd : [jsonLd]).map((entry) => (
+      <script type="application/ld+json" set:html={JSON.stringify(entry).replace(/</g, "\\u003c")} />
+    ))}
   </head>
   <body>
     <a class="skip-link visually-hidden" href="#content">跳到主要內容</a>

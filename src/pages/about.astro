@@ -4,7 +4,7 @@ import { loadSite } from "../lib/content.mjs";
 
 const site = loadSite();
 const title = `關於與更正｜${site.encyclopedia_name}`;
-const description = "說明「AI呷飽沒」百科內容的來源、AI 揭露、健康提醒與更正管道。兩位 AI 主持人不具名。";
+const description = "說明「AI呷飽沒」百科內容的來源、AI 揭露、健康提醒、更正管道與 2026-12-29 別名更正紀錄。兩位 AI 主持人不具名。";
 ---
 <Base title={title} description={description} path="/about/">
   <nav class="breadcrumb" aria-label="Breadcrumbs">
@@ -28,6 +28,21 @@ const description = "說明「AI呷飽沒」百科內容的來源、AI 揭露、
       {" "}
       <a href={site.correction_contact.url}>{site.correction_contact.channel}</a>
     </p>
+    <h2>更正紀錄</h2>
+    <p>2026-12-29 這次修訂更正了各頁的別名與容易混淆名稱。</p>
+    <ul>
+      <li>滷肉飯：「魯肉飯」是同義寫法。肉燥飯是南部對碎肉滷汁淋飯的地方叫法；爌肉飯、焢肉飯、炕肉飯是中北部對整塊滷五花肉配飯的叫法。</li>
+      <li>牛肉麵：川味牛肉麵、紅燒牛肉麵、清燉牛肉麵、紅肉白湯是流派或吃法；加州牛肉麵是相關支線。</li>
+      <li>碗粿：「碗糕」是同義或近義寫法。碗糕粿、碗仔粿、碗仔粄、水粄是地方叫法。黑碗粿、白碗粿是地方版本；台南的黑碗粿是鹹的，嘉義的黑碗粿指黑糖甜碗粿。</li>
+      <li>蚵仔煎：煎䭔與蚵仔煎只部分相似。</li>
+      <li>酸菜：鹹菜是同義寫法。福菜（覆菜）與梅乾菜是同一棵芥菜的後續加工階段。</li>
+      <li>切仔麵：「摵仔麵」是本字或同義寫法。</li>
+      <li>油飯：「油飰」是舊寫法。彌月油飯、麻油油飯是場合或版本。</li>
+      <li>薑母鴨：不再列出正文沒有寫到的「薑母鴨鍋」「番鴨薑母」。</li>
+      <li>羊肉爐：「羊肉火鍋」是同義寫法。藥膳羊肉爐、紅燒羊肉爐、清燉羊肉爐是方便分類的叫法。</li>
+      <li>麻油雞：雞酒、麻油酒、麻油雞酒是同義寫法。娘酒雞是客家用娘酒的相關做法。</li>
+      <li>湯圓：圓仔是台語叫法，冬節圓是節慶名稱。元宵是容易混淆的食物；鹹圓仔、客家鹹湯圓是種類。</li>
+    </ul>
     <h2>收聽</h2>
     <ul>
       <li><a href={site.platform_links.soundon}>SoundOn</a></li>
