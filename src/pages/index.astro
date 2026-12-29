@@ -1,0 +1,100 @@
+---
+import Base from "../layouts/Base.astro";
+import { loadDishes, loadEpisodes, loadSite, loadTopics } from "../lib/content.mjs";
+import { absoluteUrl, resolveSiteUrl } from "../lib/site-url.mjs";
+
+const site = loadSite();
+const dishes = loadDishes();
+const topics = loadTopics();
+const episodes = loadEpisodes().slice().reverse();
+const latest = episodes.slice(0, 5);
+const siteUrl = resolveSiteUrl({
+  allowLocalFallback: import.meta.env.DEV || process.env.SITE_URL_ALLOW_LOCAL === "1",
+});
+const title = site.encyclopedia_name;
+const description = site.encyclopedia_positioning;
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "PodcastSeries",
+  name: site.show_name,
+  description: site.short_description,
+  url: absoluteUrl(siteUrl, "/"),
+  inLanguage: "zh-Hant-TW",
+  image: absoluteUrl(siteUrl, "/og.jpg"),
+  webFeed: site.platform_links.rss,
+};
+---
+<Base title={title} description={description} path="/" jsonLd={jsonLd} image="/og.jpg" imageAlt="AI呷飽沒節目封面：兩位 AI 主持人與一碗滷肉飯">
+  <section class="hero">
+    <img
+      src="/images/show-cover.jpg"
+      alt="AI呷飽沒節目封面：兩位 AI 主持人與一碗滷肉飯"
+      width="1200"
+      height="1200"
+      fetchpriority="high"
+    />
+    <div>
+      <h1>{site.encyclopedia_name}</h1>
+      <p class="lede">{site.encyclopedia_positioning}</p>
+      <p class="lede">{site.tagline}</p>
+      <p class="lede">{site.short_description}</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>收聽平台</h2>
+    <ul class="platform-list">
+      <li><a href={site.platform_links.soundon}>SoundOn</a></li>
+      <li><a href={site.platform_links.spotify}>Spotify</a></li>
+      <li><a href={site.platform_links.kkbox}>KKBOX</a></li>
+      <li><a href={site.platform_links.apple_podcasts}>Apple Podcasts</a></li>
+      <li><a href={site.platform_links.youtube_podcast_playlist}>YouTube</a></li>
+      <li><a href={site.platform_links.rss}>RSS</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>最新集數</h2>
+    <ul class="episode-list">
+      {latest.map((episode) => (
+        <li>
+          <a href={episode.path}>{episode.title}</a>
+          <p class="meta">{episode.release_date}　{episode.dish}</p>
+        </li>
+      ))}
+    </ul>
+    <p><a href="/episodes/">全部 {episodes.length} 集</a></p>
+  </section>
+
+  <section>
+    <h2>{site.encyclopedia_name}</h2>
+    <div class="card-grid">
+      {dishes.map((dish) => (
+        <article class="card">
+          <a href={`/dishes/${dish.slug}/`}>
+            <img
+              src={`/${dish.image}`}
+              alt={`${dish.name}百科封面`}
+              width="1200"
+              height="1200"
+              loading="lazy"
+            />
+          </a>
+          <h3><a href={`/dishes/${dish.slug}/`}>{dish.name}</a></h3>
+          <p class="meta">{dish.description}</p>
+        </article>
+      ))}
+    </div>
+    <p><a href="/dishes/">百科總覽</a></p>
+  </section>
+
+  <section>
+    <h2>主題</h2>
+    <ul>
+      {topics.map((topic) => (
+        <li><a href={`/topics/${topic.slug}/`}>{topic.name}</a></li>
+      ))}
+    </ul>
+  </section>
+</Base>

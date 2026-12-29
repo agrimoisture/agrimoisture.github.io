@@ -1,0 +1,30 @@
+---
+import Base from "../../layouts/Base.astro";
+import { loadDishes, loadSite } from "../../lib/content.mjs";
+
+const site = loadSite();
+const dishes = loadDishes();
+const title = `台灣小吃百科｜${site.encyclopedia_name}`;
+const description = site.encyclopedia_positioning;
+---
+<Base title={title} description={description} path="/dishes/">
+  <nav class="breadcrumb" aria-label="Breadcrumbs">
+    <ol>
+      <li><a href="/">首頁</a></li>
+      <li><a href="/dishes/" aria-current="page">百科</a></li>
+    </ol>
+  </nav>
+  <h1>{title}</h1>
+  <p class="lede">{site.encyclopedia_positioning}</p>
+  <div class="card-grid">
+    {dishes.map((dish) => (
+      <article class="card">
+        <a href={`/dishes/${dish.slug}/`}>
+          <img src={`/${dish.image}`} alt={`${dish.name}百科封面`} width="1200" height="1200" loading="lazy" />
+        </a>
+        <h2><a href={`/dishes/${dish.slug}/`}>{dish.name}</a></h2>
+        <p>{dish.description}</p>
+      </article>
+    ))}
+  </div>
+</Base>

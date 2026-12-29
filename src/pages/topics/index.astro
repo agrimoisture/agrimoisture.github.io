@@ -1,0 +1,26 @@
+---
+import Base from "../../layouts/Base.astro";
+import { loadSite, loadTopics } from "../../lib/content.mjs";
+
+const site = loadSite();
+const topics = loadTopics();
+const title = `主題｜${site.encyclopedia_name}`;
+const description = "跨菜主題：在來米與蓬萊米、糯米、紅蔥頭與油蔥酥、黑麻油、老薑與米酒。";
+---
+<Base title={title} description={description} path="/topics/">
+  <nav class="breadcrumb" aria-label="Breadcrumbs">
+    <ol>
+      <li><a href="/">首頁</a></li>
+      <li><a href="/topics/" aria-current="page">主題</a></li>
+    </ol>
+  </nav>
+  <h1>{title}</h1>
+  <ul class="episode-list">
+    {topics.map((topic) => (
+      <li>
+        <a href={`/topics/${topic.slug}/`}>{topic.title}</a>
+        <p class="meta">{topic.description}</p>
+      </li>
+    ))}
+  </ul>
+</Base>

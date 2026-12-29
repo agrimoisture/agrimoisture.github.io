@@ -1,0 +1,41 @@
+---
+import Base from "../layouts/Base.astro";
+import { loadSite } from "../lib/content.mjs";
+
+const site = loadSite();
+const title = `關於與更正｜${site.encyclopedia_name}`;
+const description = "說明「AI呷飽沒」百科內容的來源、AI 揭露、健康提醒與更正管道。兩位 AI 主持人不具名。";
+---
+<Base title={title} description={description} path="/about/">
+  <nav class="breadcrumb" aria-label="Breadcrumbs">
+    <ol>
+      <li><a href="/">首頁</a></li>
+      <li><a href="/about/" aria-current="page">關於與更正</a></li>
+    </ol>
+  </nav>
+  <article class="article-body">
+    <h1>{title}</h1>
+    <p>{site.short_description}</p>
+    <p>{site.tagline}</p>
+    <h2>內容來源</h2>
+    <p>內容整理自節目已查核的腳本與各集公開說明欄的參考資料。兩位 AI 主持人不具名。</p>
+    <h2>揭露與提醒</h2>
+    <p>{site.ai_disclosure}</p>
+    <p>{site.health_note}</p>
+    <h2>更正</h2>
+    <p>
+      {site.correction_contact.text}
+      {" "}
+      <a href={site.correction_contact.url}>{site.correction_contact.channel}</a>
+    </p>
+    <h2>收聽</h2>
+    <ul>
+      <li><a href={site.platform_links.soundon}>SoundOn</a></li>
+      <li><a href={site.platform_links.spotify}>Spotify</a></li>
+      <li><a href={site.platform_links.kkbox}>KKBOX</a></li>
+      <li><a href={site.platform_links.apple_podcasts}>Apple Podcasts</a></li>
+      <li><a href={site.platform_links.youtube_channel}>YouTube 頻道</a></li>
+      <li><a href={site.platform_links.rss}>RSS</a></li>
+    </ul>
+  </article>
+</Base>

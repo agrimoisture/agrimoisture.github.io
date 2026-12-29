@@ -1,0 +1,104 @@
+---
+import Base from "../../layouts/Base.astro";
+import {
+  dishBySlug,
+  formatDuration,
+  isoDuration,
+  loadEpisodes,
+  loadSite,
+} from "../../lib/content.mjs";
+import { absoluteUrl, resolveSiteUrl } from "../../lib/site-url.mjs";
+
+export function getStaticPaths() {
+  return loadEpisodes().map((episode) => ({
+    params: { slug: episode.slug },
+    props: { episode },
+  }));
+}
+
+const { episode } = Astro.props;
+const site = loadSite();
+const episodes = loadEpisodes();
+const prev = episodes.find((item) => item.episode === episode.episode - 1);
+const next = episodes.find((item) => item.episode === episode.episode + 1);
+const dishSlug = episode.dish_page ? episode.dish_page.split("/").filter(Boolean).at(-1) : null;
+const dish = dishSlug ? dishBySlug(dishSlug) : null;
+const path = episode.path;
+const title = `${episode.title}｜${site.encyclopedia_name}`;
+const description = episode.description.slice(0, 110);
+const siteUrl = resolveSiteUrl({
+  allowLocalFallback: import.meta.env.DEV || process.env.SITE_URL_ALLOW_LOCAL === "1",
+});
+const image = dish ? `/${dish.image}` : "/images/show-cover.jpg";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "PodcastEpisode",
+  name: episode.title,
+  episodeNumber: episode.episode,
+  datePublished: episode.release_datetime,
+  description: episode.description,
+  timeRequired: isoDuration(episode.duration_seconds),
+  url: absoluteUrl(siteUrl, path),
+  inLanguage: "zh-Hant-TW",
+  image: absoluteUrl(siteUrl, image),
+  partOfSeries: {
+    "@type": "PodcastSeries",
+    name: site.show_name,
+    url: absoluteUrl(siteUrl, "/"),
+  },
+  associatedMedia: {
+    "@type": "MediaObject",
+    contentUrl: episode.soundon_url,
+  },
+};
+---
+<Base
+  title={title}
+  description={description}
+  path={path}
+  image={image}
+  imageAlt={dish ? `${dish.name}百科封面` : "AI呷飽沒節目封面"}
+  type="article"
+  jsonLd={jsonLd}
+  published={episode.release_datetime}
+  modified={episode.release_date}
+>
+  <nav class="breadcrumb" aria-label="Breadcrumbs">
+    <ol>
+      <li><a href="/">首頁</a></li>
+      <li><a href="/episodes/">集數</a></li>
+      <li><a href={path} aria-current="page">EP{episode.episode}</a></li>
+    </ol>
+  </nav>
+  <article>
+    <h1>{title}</h1>
+    <p class="meta">{episode.release_date}　{formatDuration(episode.duration_seconds)}　{episode.dish}</p>
+    <img
+      class="cover"
+      src={image}
+      alt={dish ? `${dish.name}百科封面` : "AI呷飽沒節目封面"}
+      width="1200"
+      height="1200"
+      fetchpriority="high"
+    />
+    <div class="article-body">
+      <p>{episode.description}</p>
+    </div>
+    <p>
+      <a class="button-link" href={episode.soundon_url}>在 SoundOn 收聽</a>
+      {" "}
+      <a class="button-link" href={episode.youtube_url}>在 YouTube 觀看</a>
+    </p>
+    {dish && (
+      <p><a href={episode.dish_page}>{dish.name}百科</a></p>
+    )}
+    {!dish && (
+      <p>米糕系列尚未播完，百科頁會在五集播完後再整理。</p>
+    )}
+    <nav class="pager" aria-label="前後集">
+      {prev && <a href={prev.path}>上一集：EP{prev.episode}</a>}
+      {next && <a href={next.path}>下一集：EP{next.episode}</a>}
+    </nav>
+  </article>
+</Base>

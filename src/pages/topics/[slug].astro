@@ -1,0 +1,70 @@
+---
+import Base from "../../layouts/Base.astro";
+import { loadDishes, loadSite, loadTopics } from "../../lib/content.mjs";
+import { renderMarkdown } from "../../lib/render.mjs";
+import { absoluteUrl, resolveSiteUrl } from "../../lib/site-url.mjs";
+
+export function getStaticPaths() {
+  return loadTopics().map((topic) => ({ params: { slug: topic.slug }, props: { topic } }));
+}
+
+const { topic } = Astro.props;
+const site = loadSite();
+const dishes = loadDishes().filter((dish) => (topic.related_dishes || []).includes(dish.slug));
+const html = renderMarkdown(topic.markdown.body);
+const path = `/topics/${topic.slug}/`;
+const title = `${topic.title}｜${site.encyclopedia_name}`;
+const siteUrl = resolveSiteUrl({
+  allowLocalFallback: import.meta.env.DEV || process.env.SITE_URL_ALLOW_LOCAL === "1",
+});
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: topic.title,
+  description: topic.description,
+  inLanguage: "zh-Hant-TW",
+  dateModified: topic.updated,
+  image: absoluteUrl(siteUrl, "/images/show-cover.jpg"),
+  mainEntityOfPage: absoluteUrl(siteUrl, path),
+  author: {
+    "@type": "Organization",
+    name: site.show_name,
+  },
+  publisher: {
+    "@type": "Organization",
+    name: site.show_name,
+  },
+};
+---
+<Base
+  title={title}
+  description={topic.description}
+  path={path}
+  type="article"
+  jsonLd={jsonLd}
+  modified={topic.updated}
+>
+  <nav class="breadcrumb" aria-label="Breadcrumbs">
+    <ol>
+      <li><a href="/">首頁</a></li>
+      <li><a href="/topics/">主題</a></li>
+      <li><a href={path} aria-current="page">{topic.title}</a></li>
+    </ol>
+  </nav>
+  <article>
+    <h1>{title}</h1>
+    <p class="meta">更新日期 {topic.updated}</p>
+    <div class="article-body" set:html={html} />
+    {dishes.length > 0 && (
+      <nav aria-label="相關百科">
+        <h2>相關百科</h2>
+        <ul>
+          {dishes.map((dish) => (
+            <li><a href={`/dishes/${dish.slug}/`}>{dish.name}</a></li>
+          ))}
+        </ul>
+      </nav>
+    )}
+  </article>
+</Base>

@@ -1,0 +1,28 @@
+---
+import Base from "../../layouts/Base.astro";
+import { loadEpisodes, loadSite } from "../../lib/content.mjs";
+
+const site = loadSite();
+const episodes = loadEpisodes().slice().reverse();
+const title = `集數｜${site.encyclopedia_name}`;
+const description = `「${site.show_name}」已播出的 EP1 至 EP${episodes.length} 集列表。`;
+---
+<Base title={title} description={description} path="/episodes/">
+  <nav class="breadcrumb" aria-label="Breadcrumbs">
+    <ol>
+      <li><a href="/">首頁</a></li>
+      <li><a href="/episodes/" aria-current="page">集數</a></li>
+    </ol>
+  </nav>
+  <h1>{title}</h1>
+  <p class="lede">已播出 EP1 至 EP{episodes.length}。米糕系列尚未播完，百科頁會在五集播完後再整理。</p>
+  <ol class="episode-list" reversed>
+    {episodes.map((episode) => (
+      <li>
+        <a href={episode.path}>{episode.title}</a>
+        <p class="meta">{episode.release_date}　{episode.dish}</p>
+        {episode.dish_page && <p><a href={episode.dish_page}>{episode.dish}百科</a></p>}
+      </li>
+    ))}
+  </ol>
+</Base>

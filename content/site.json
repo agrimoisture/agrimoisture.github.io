@@ -1,0 +1,150 @@
+{
+  "show_name": "AI呷飽沒",
+  "language": "zh-Hant-TW",
+  "short_description": "「AI呷飽沒」是一個把美食跟農業知識裝在同一個碗裡的 podcast。兩位 AI 主持人每週挑一道大家熟悉的台灣菜，從材料從哪裡來、這道菜背後的故事、怎麼煮、怎麼吃，一路聊到它跟土地的關係。查得到出處的才講，查不到的就老實說查不到。",
+  "encyclopedia_name": "AI呷飽沒台灣小吃百科",
+  "encyclopedia_positioning": "「AI呷飽沒」台灣小吃百科把節目播出過的台灣小吃整理成一道一頁，每一條都附上別名、地方差異和參考文獻。",
+  "tagline": "我們是AI，你呷飽沒？",
+  "platform_links": {
+    "soundon": "https://sndn.link/aichiba",
+    "soundon_player": "https://player.soundon.fm/p/27033139-192f-42f4-b692-1bf07ac7ec2a",
+    "rss": "https://feeds.soundon.fm/podcasts/27033139-192f-42f4-b692-1bf07ac7ec2a.xml",
+    "spotify": "https://open.spotify.com/show/6dPe5RMc4vFbt1i39xZ71d",
+    "kkbox": "https://podcast.kkbox.com/tw/channel/5Xmsli1nIIEb7O-3cS",
+    "apple_podcasts": "https://podcasts.apple.com/tw/podcast/ai%E5%91%B7%E9%A3%BD%E6%B2%92/id6821782327",
+    "youtube_podcast_playlist": "https://www.youtube.com/playlist?list=PLZ9YkF_g9FtI",
+    "youtube_channel": "https://www.youtube.com/channel/UC7SYwGgMfV7p3HOyX3SDZUw",
+    "x": "https://x.com/AgriMoisture",
+    "instagram": "https://www.instagram.com/agrimoisture9"
+  },
+  "ai_disclosure": "本節目由 AI 生成，內容經查核但仍可能有誤。",
+  "health_note": "內容僅供知識分享，不構成醫療、營養或食品安全建議；個人健康問題請諮詢專業人員。",
+  "sponsorship_note": "本節目未接受任何品牌贊助；如有合作將另行標示。",
+  "correction_contact": {
+    "channel": "X @AgriMoisture 私訊",
+    "url": "https://x.com/AgriMoisture",
+    "text": "發現錯誤或想交流？歡迎到 X @AgriMoisture 私訊，我們會更正。"
+  },
+  "cover_image": "images/show-cover.jpg",
+  "released_episodes_as_of": "2026-12-29",
+  "released_episode_count": 57,
+  "encyclopedia_dishes": [
+    {
+      "slug": "lu-rou-fan",
+      "name": "滷肉飯",
+      "episodes": [
+        1,
+        5
+      ],
+      "image": "images/lu-rou-fan.jpg"
+    },
+    {
+      "slug": "beef-noodle",
+      "name": "牛肉麵",
+      "episodes": [
+        6,
+        10
+      ],
+      "image": "images/beef-noodle.jpg"
+    },
+    {
+      "slug": "wan-gui",
+      "name": "碗粿",
+      "episodes": [
+        11,
+        15
+      ],
+      "image": "images/wan-gui.jpg"
+    },
+    {
+      "slug": "oyster-omelette",
+      "name": "蚵仔煎",
+      "episodes": [
+        16,
+        20
+      ],
+      "image": "images/oyster-omelette.jpg"
+    },
+    {
+      "slug": "pickled-mustard-greens",
+      "name": "酸菜",
+      "episodes": [
+        21,
+        25
+      ],
+      "image": "images/pickled-mustard-greens.jpg"
+    },
+    {
+      "slug": "qie-zai-mian",
+      "name": "切仔麵",
+      "episodes": [
+        26,
+        30
+      ],
+      "image": "images/qie-zai-mian.jpg"
+    },
+    {
+      "slug": "oil-rice",
+      "name": "油飯",
+      "episodes": [
+        31,
+        35
+      ],
+      "image": "images/oil-rice.jpg"
+    },
+    {
+      "slug": "ginger-duck",
+      "name": "薑母鴨",
+      "episodes": [
+        36,
+        40
+      ],
+      "image": "images/ginger-duck.jpg"
+    },
+    {
+      "slug": "mutton-hot-pot",
+      "name": "羊肉爐",
+      "episodes": [
+        41,
+        45
+      ],
+      "image": "images/mutton-hot-pot.jpg"
+    },
+    {
+      "slug": "sesame-oil-chicken",
+      "name": "麻油雞",
+      "episodes": [
+        46,
+        50
+      ],
+      "image": "images/sesame-oil-chicken.jpg"
+    },
+    {
+      "slug": "tangyuan",
+      "name": "湯圓",
+      "episodes": [
+        51,
+        55
+      ],
+      "image": "images/tangyuan.jpg"
+    }
+  ],
+  "topic_pages": [
+    {
+      "slug": "rice-varieties",
+      "name": "在來米與蓬萊米"
+    },
+    {
+      "slug": "glutinous-rice",
+      "name": "糯米：長糯與圓糯"
+    },
+    {
+      "slug": "fried-shallots",
+      "name": "紅蔥頭與油蔥酥"
+    },
+    {
+      "slug": "black-sesame-oil",
+      "name": "黑麻油、老薑與米酒"
+    }
+  ]
+}

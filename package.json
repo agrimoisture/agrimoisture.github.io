@@ -1,0 +1,19 @@
+{
+  "name": "ai-chiba-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare:assets": "node scripts/prepare-assets.mjs",
+    "dev": "npm run prepare:assets && astro dev",
+    "build": "npm run prepare:assets && astro build && node scripts/emit-crawl-files.mjs",
+    "preview": "astro preview",
+    "verify": "node scripts/verify-site.mjs",
+    "check": "npm run build && npm run verify"
+  },
+  "dependencies": {
+    "astro": "^5.16.6",
+    "gray-matter": "^4.0.3",
+    "marked": "^15.0.12"
+  }
+}
