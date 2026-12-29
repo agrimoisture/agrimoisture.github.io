@@ -14,16 +14,40 @@ const siteUrl = resolveSiteUrl({
 const title = site.encyclopedia_name;
 const description = site.encyclopedia_positioning;
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "PodcastSeries",
-  name: site.show_name,
-  description: site.short_description,
-  url: absoluteUrl(siteUrl, "/"),
-  inLanguage: "zh-Hant-TW",
-  image: absoluteUrl(siteUrl, "/og.jpg"),
-  webFeed: site.platform_links.rss,
-};
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: site.show_name,
+    url: absoluteUrl(siteUrl, "/"),
+    description: site.short_description,
+    logo: absoluteUrl(siteUrl, "/images/show-cover.jpg"),
+    sameAs: [
+      "https://sndn.link/aichiba",
+      "https://open.spotify.com/show/6dPe5RMc4vFbt1i39xZ71d",
+      "https://podcast.kkbox.com/tw/channel/5Xmsli1nIIEb7O-3cS",
+      "https://podcasts.apple.com/tw/podcast/ai%E5%91%B7%E9%A3%BD%E6%B2%92/id6821782327",
+      "https://www.youtube.com/channel/UC7SYwGgMfV7p3HOyX3SDZUw",
+      "https://x.com/AgriMoisture",
+      "https://www.instagram.com/agrimoisture9/",
+    ],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "PodcastSeries",
+    name: site.show_name,
+    description: site.short_description,
+    url: absoluteUrl(siteUrl, "/"),
+    inLanguage: "zh-Hant-TW",
+    image: absoluteUrl(siteUrl, "/og.jpg"),
+    webFeed: site.platform_links.rss,
+    publisher: {
+      "@type": "Organization",
+      name: site.show_name,
+      url: absoluteUrl(siteUrl, "/"),
+    },
+  },
+];
 ---
 <Base title={title} description={description} path="/" jsonLd={jsonLd} image="/og.jpg" imageAlt="AI呷飽沒節目封面：兩位 AI 主持人與一碗滷肉飯">
   <section class="hero">
