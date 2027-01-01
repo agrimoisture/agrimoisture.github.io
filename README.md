@@ -72,5 +72,6 @@ curl "https://api.indexnow.org/indexnow?url=https://你的正式網域/&key=fe2c
 
 - 每個內部連結與引用錨點都能對到產出的 HTML
 - 百科與主題正文、集數說明出現在原始 HTML
-- 每頁有 title、description、canonical、唯一 title、一個 H1
+- 每頁有 title、description、canonical、唯一 title 與 description、Open Graph、一個 H1
 - `robots.txt` 允許爬取，`sitemap.xml` 含 lastmod
+- 首頁有 Google Search Console 驗證 meta，根目錄提供 `googlec6949609bd9d5799.html`

@@ -5,7 +5,7 @@ import { loadDishes, loadSite } from "../../lib/content.mjs";
 const site = loadSite();
 const dishes = loadDishes();
 const title = `台灣小吃百科｜${site.encyclopedia_name}`;
-const description = site.encyclopedia_positioning;
+const description = `「${site.show_name}」台灣小吃百科總覽，列出已整理的各道菜百科頁。`;
 ---
 <Base title={title} description={description} path="/dishes/">
   <nav class="breadcrumb" aria-label="Breadcrumbs">

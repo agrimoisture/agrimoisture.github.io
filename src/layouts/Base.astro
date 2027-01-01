@@ -39,6 +39,9 @@ const nav = [
     <meta name="text-scale" content="scale" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    {path === "/" && (
+      <meta name="google-site-verification" content="epgF5SS78cnEhShlIfXWLrkm0svyISB4Y7fwRxRp-CI" />
+    )}
     <link rel="canonical" href={canonical} />
     <meta property="og:locale" content="zh_TW" />
     <meta property="og:site_name" content={site.show_name} />

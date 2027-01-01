@@ -33,7 +33,10 @@ function fileForPath(pathname) {
   return join(dist, pathname.slice(1));
 }
 
-const htmlFiles = walk(dist).filter((file) => file.endsWith(".html"));
+const htmlFiles = walk(dist).filter((file) => {
+  if (!file.endsWith(".html")) return false;
+  return relative(dist, file).replaceAll("\\", "/") !== "googlec6949609bd9d5799.html";
+});
 const pages = new Map();
 for (const file of htmlFiles) {
   pages.set(pagePathFromFile(file), readFileSync(file, "utf8"));
@@ -96,11 +99,36 @@ for (const [path, html] of pages) {
 }
 
 const titles = new Map();
+const descriptions = new Map();
 for (const [path, html] of pages) {
   const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
-  if (!title) continue;
-  if (titles.has(title)) fail(`Duplicate title "${title}" on ${titles.get(title)} and ${path}`);
-  titles.set(title, path);
+  if (title) {
+    if (titles.has(title)) fail(`Duplicate title "${title}" on ${titles.get(title)} and ${path}`);
+    titles.set(title, path);
+  }
+  const description = html.match(/<meta name=["']description["'] content=["']([^"']+)["']/)?.[1];
+  if (description) {
+    if (descriptions.has(description)) {
+      fail(`Duplicate description on ${descriptions.get(description)} and ${path}`);
+    }
+    descriptions.set(description, path);
+  }
+  if (!/property=["']og:title["']/.test(html)) fail(`${path}: missing og:title`);
+  if (!/property=["']og:description["']/.test(html)) fail(`${path}: missing og:description`);
+  if (!/property=["']og:url["']/.test(html)) fail(`${path}: missing og:url`);
+  if (!/property=["']og:image["']/.test(html)) fail(`${path}: missing og:image`);
+}
+
+const homeHtml = pages.get("/") || "";
+if (!homeHtml.includes('name="google-site-verification" content="epgF5SS78cnEhShlIfXWLrkm0svyISB4Y7fwRxRp-CI"')
+  && !homeHtml.includes("name='google-site-verification' content='epgF5SS78cnEhShlIfXWLrkm0svyISB4Y7fwRxRp-CI'")) {
+  fail("Homepage missing Google site verification meta tag");
+}
+
+const gscFile = join(dist, "googlec6949609bd9d5799.html");
+const gscBody = readSafe(gscFile).replace(/\n$/, "");
+if (gscBody !== "google-site-verification: googlec6949609bd9d5799.html") {
+  fail("Google Search Console verification file missing or altered");
 }
 
 for (const dish of loadDishes()) {
