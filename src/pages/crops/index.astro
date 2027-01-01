@@ -1,0 +1,55 @@
+---
+import Base from "../../layouts/Base.astro";
+import { loadCrops } from "../../lib/crops.mjs";
+import { loadSite } from "../../lib/content.mjs";
+import { absoluteUrl, resolveSiteUrl } from "../../lib/site-url.mjs";
+
+const site = loadSite();
+const crops = loadCrops();
+const title = `作物｜${site.encyclopedia_name}`;
+const description = "依研究資料庫整理的作物與原料頁，列出本站百科菜色與資料所載的台灣產區。";
+const siteUrl = resolveSiteUrl({
+  allowLocalFallback: import.meta.env.DEV || process.env.SITE_URL_ALLOW_LOCAL === "1",
+});
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: title,
+  description,
+  inLanguage: "zh-Hant-TW",
+  url: absoluteUrl(siteUrl, "/crops/"),
+  mainEntity: {
+    "@type": "ItemList",
+    numberOfItems: crops.length,
+    itemListElement: crops.map((crop, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: crop.crop_name,
+      url: absoluteUrl(siteUrl, crop.path),
+    })),
+  },
+};
+---
+<Base title={title} description={description} path="/crops/" jsonLd={jsonLd}>
+  <div class="index-page">
+  <nav class="breadcrumb" aria-label="Breadcrumbs">
+    <ol>
+      <li><a href="/">首頁</a></li>
+      <li><a href="/crops/" aria-current="page">作物</a></li>
+    </ol>
+  </nav>
+  <h1>{title}</h1>
+  <p class="lede">這些作物頁只使用研究資料庫匯出的作物、菜色連結與產區紀錄，不另補資料庫沒有的事實。菜色連結依菜名對到本站既有百科頁。</p>
+  <ul class="episode-list">
+    {crops.map((crop) => (
+      <li>
+        <a href={crop.path}>{crop.crop_name}</a>
+        <p class="meta">
+          本站百科 {crop.siteLinks.length} 道
+          {crop.regions.some((region) => region.regions) ? `　產區紀錄 ${crop.regions.filter((region) => region.regions).length} 筆` : "　資料庫內無台灣產區地名"}
+        </p>
+      </li>
+    ))}
+  </ul>
+  </div>
+</Base>

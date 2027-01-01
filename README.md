@@ -46,6 +46,14 @@ SITE_URL_ALLOW_LOCAL=1 npx astro preview --host 127.0.0.1 --port 4321
 6. 若有對應主題，在主題頁 `related_dishes` 與百科頁「相關主題」互相連結。內部連結使用結尾斜線，例如 `/topics/rice-varieties/`。
 7. 執行 `npm run build` 與 `npm run verify`。
 
+## 作物頁
+
+作物資料在 `content/crops.json`，由研究資料庫匯出。建置時產生 `/crops/` 與每一項作物頁，並在百科頁加上「用到的作物」。英文作物譯文在 `content/en/crops.json`。
+
+## 英文版
+
+英文版在 `/en/`，涵蓋首頁、百科頁、集數總覽與作物頁。百科譯文在 `content/en/dishes/`。有對應頁的中英文網址會互相加上 hreflang，並寫入 sitemap。
+
 ## 新增主題頁
 
 1. 新增 `content/topics/<slug>.md`。
@@ -75,3 +83,4 @@ curl "https://api.indexnow.org/indexnow?url=https://你的正式網域/&key=fe2c
 - 每頁有 title、description、canonical、唯一 title 與 description、Open Graph、一個 H1
 - `robots.txt` 允許爬取，`sitemap.xml` 含 lastmod
 - 首頁有 Google Search Console 驗證 meta，根目錄提供 `googlec6949609bd9d5799.html`
+- 作物頁、英文頁、hreflang，以及 sitemap 中的作物與英文網址

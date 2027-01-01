@@ -1,0 +1,36 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { loadEnglishEpisodes, loadEnglishSite, loadEpisodes } from "../../../lib/content.mjs";
+
+const en = loadEnglishSite();
+const episodes = loadEpisodes().slice().reverse();
+const translated = loadEnglishEpisodes();
+const title = `Episodes | ${en.encyclopedia_name}`;
+const description = `List of released episodes EP1 through EP${episodes.length} of AI呷飽沒.`;
+---
+<Base title={title} description={description} path="/en/episodes/">
+  <div class="index-page">
+  <nav class="breadcrumb" aria-label="Breadcrumbs">
+    <ol>
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/episodes/" aria-current="page">Episodes</a></li>
+    </ol>
+  </nav>
+  <h1>{title}</h1>
+  <p class="lede">{en.episodes_lede}</p>
+  <p class="lede">Episode pages themselves remain in Traditional Chinese. Dish encyclopedia links on this page go to the English dish pages.</p>
+  <ol class="episode-list" reversed>
+    {episodes.map((episode) => {
+      const item = translated.episodes.find((entry) => entry.episode === episode.episode);
+      const dishHref = episode.dish_page ? episode.dish_page.replace("/dishes/", "/en/dishes/") : null;
+      return (
+        <li>
+          <a href={episode.path}>{item?.title || episode.title}</a>
+          <p class="meta">{episode.release_date}　{item?.dish || episode.dish}</p>
+          {dishHref && <p><a href={dishHref}>{item?.dish || episode.dish} encyclopedia</a></p>}
+        </li>
+      );
+    })}
+  </ol>
+  </div>
+</Base>

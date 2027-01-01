@@ -1,0 +1,11 @@
+{
+  "encyclopedia_name": "AI呷飽沒 Taiwanese Snack Encyclopedia",
+  "encyclopedia_positioning": "The AI呷飽沒 Taiwanese snack encyclopedia turns snacks already covered on the programme into one page per dish. Each entry includes aliases, local differences, and references.",
+  "short_description": "AI呷飽沒 is a podcast that puts food and agricultural knowledge in the same bowl. Two AI hosts pick a familiar Taiwanese dish each week and talk through where the ingredients come from, the story behind the dish, how it is cooked, how it is eaten, and how it relates to the land. They state only what can be sourced, and say plainly when something cannot be found.",
+  "tagline": "We are AI. Have you eaten yet?",
+  "home_description": "English edition of the AI呷飽沒 Taiwanese snack encyclopedia: dish pages, the episode index, and crop pages translated from the Traditional Chinese site.",
+  "episodes_lede": "Episodes EP1 through EP57 have been released. The migao (米糕) series is not yet complete; the encyclopedia page will be compiled after all five episodes have aired.",
+  "dishes_index_description": "Index of the AI呷飽沒 Taiwanese snack encyclopedia dish pages that have been compiled.",
+  "crops_index_description": "Crop and ingredient pages compiled from the research database, listing encyclopedia dishes on this site and the Taiwanese production regions recorded in the data.",
+  "crops_index_lede": "These crop pages use only the crop, dish-link, and production-region records exported from the research database. They do not add facts that the database does not contain. Dish links are matched to existing encyclopedia pages on this site by dish name."
+}

@@ -185,6 +185,52 @@
     text-decoration-thickness: 2px;
   }
 
+  .lang-switch {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.85rem;
+    margin-block-start: 0.35rem;
+    font-family: var(--font-ui);
+  }
+
+  .lang-switch a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2.75rem;
+    text-decoration: none;
+  }
+
+  .lang-switch a[aria-current="page"] {
+    color: var(--text);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+
+  .index-page {
+    max-inline-size: var(--measure);
+    margin-inline: auto;
+  }
+
+  .index-page .breadcrumb {
+    margin-inline: 0;
+  }
+
+  .crop-block ul {
+    padding-inline-start: 1.3rem;
+  }
+
+  .crop-block li + li {
+    margin-block-start: 0.35rem;
+  }
+
+  .crop-block a + span,
+  .crop-block span + span,
+  article li a + span,
+  article li span + span {
+    margin-inline-start: 0.45rem;
+  }
+
   main {
     padding-block: 1.5rem 3rem;
   }

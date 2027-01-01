@@ -1,0 +1,1629 @@
+{
+ "dishes": [
+  {
+   "dish_slug": "lurou",
+   "dish_name": "滷肉飯",
+   "ep_range": "EP01–05",
+   "folder_path": "/workspace/lurou",
+   "citation_count": 22
+  },
+  {
+   "dish_slug": "beefnoodle",
+   "dish_name": "牛肉麵",
+   "ep_range": "EP06–10",
+   "folder_path": "/workspace/beefnoodle",
+   "citation_count": 31
+  },
+  {
+   "dish_slug": "wanguo",
+   "dish_name": "碗粿",
+   "ep_range": "EP11–15",
+   "folder_path": "/workspace/wanguo",
+   "citation_count": 41
+  },
+  {
+   "dish_slug": "oajian",
+   "dish_name": "蚵仔煎",
+   "ep_range": "EP16–20",
+   "folder_path": "/workspace/oajian",
+   "citation_count": 40
+  },
+  {
+   "dish_slug": "youfan",
+   "dish_name": "油飯",
+   "ep_range": "EP21–25",
+   "folder_path": "/workspace/youfan",
+   "citation_count": 59
+  },
+  {
+   "dish_slug": "qiezaimian",
+   "dish_name": "切仔麵",
+   "ep_range": "EP26–30",
+   "folder_path": "/workspace/qiezaimian",
+   "citation_count": 84
+  },
+  {
+   "dish_slug": "sishentang",
+   "dish_name": "四神湯",
+   "ep_range": "EP31–35",
+   "folder_path": "/workspace/sishentang",
+   "citation_count": 88
+  },
+  {
+   "dish_slug": "jiangmuya",
+   "dish_name": "薑母鴨",
+   "ep_range": "EP36–40",
+   "folder_path": "/workspace/jiangmuya",
+   "citation_count": 27
+  },
+  {
+   "dish_slug": "yangroulu",
+   "dish_name": "羊肉爐",
+   "ep_range": "EP41–45",
+   "folder_path": "/workspace/yangroulu",
+   "citation_count": 33
+  },
+  {
+   "dish_slug": "mayouji",
+   "dish_name": "麻油雞",
+   "ep_range": "EP46–50",
+   "folder_path": "/workspace/mayouji",
+   "citation_count": 45
+  },
+  {
+   "dish_slug": "tangyuan",
+   "dish_name": "湯圓",
+   "ep_range": "EP51–55",
+   "folder_path": "/workspace/tangyuan",
+   "citation_count": 45
+  },
+  {
+   "dish_slug": "migao",
+   "dish_name": "米糕",
+   "ep_range": "EP56–60",
+   "folder_path": "/workspace/migao",
+   "citation_count": 19
+  },
+  {
+   "dish_slug": "jiroufan",
+   "dish_name": "雞肉飯",
+   "ep_range": "EP61–65",
+   "folder_path": "/workspace/jiroufan",
+   "citation_count": 31
+  },
+  {
+   "dish_slug": "chaomifen",
+   "dish_name": "炒米粉",
+   "ep_range": "EP66–70",
+   "folder_path": "/workspace/chaomifen",
+   "citation_count": 35
+  },
+  {
+   "dish_slug": "mitaimu",
+   "dish_name": "米苔目",
+   "ep_range": "EP71–75",
+   "folder_path": "/workspace/mitaimu",
+   "citation_count": 30
+  },
+  {
+   "dish_slug": "bantiao",
+   "dish_name": "粄條",
+   "ep_range": "EP76–80",
+   "folder_path": "/workspace/bantiao",
+   "citation_count": 39
+  },
+  {
+   "dish_slug": "yimian",
+   "dish_name": "意麵",
+   "ep_range": "EP81–85",
+   "folder_path": "/workspace/yimian",
+   "citation_count": 40
+  },
+  {
+   "dish_slug": "majiangmian",
+   "dish_name": "麻醬麵",
+   "ep_range": "EP86–90",
+   "folder_path": "/workspace/majiangmian",
+   "citation_count": 67
+  },
+  {
+   "dish_slug": "mianxian",
+   "dish_name": "麵線",
+   "ep_range": "EP91–95",
+   "folder_path": "/workspace/mianxian",
+   "citation_count": 56
+  },
+  {
+   "dish_slug": "dangguiyamianxian",
+   "dish_name": "當歸鴨麵線",
+   "ep_range": "EP96–100",
+   "folder_path": "/workspace/dangguiyamianxian",
+   "citation_count": 56
+  },
+  {
+   "dish_slug": "guoshaoyimian",
+   "dish_name": "鍋燒意麵",
+   "ep_range": "EP101–105",
+   "folder_path": "/workspace/guoshaoyimian",
+   "citation_count": 50
+  },
+  {
+   "dish_slug": "shanyuyimian",
+   "dish_name": "鱔魚意麵",
+   "ep_range": "EP106–110",
+   "folder_path": "/workspace/shanyuyimian",
+   "citation_count": 55
+  },
+  {
+   "dish_slug": "rouyuan",
+   "dish_name": "肉圓",
+   "ep_range": "EP111–115",
+   "folder_path": "/workspace/rouyuan",
+   "citation_count": 61
+  },
+  {
+   "dish_slug": "paigufan",
+   "dish_name": "排骨飯",
+   "ep_range": "EP116–120",
+   "folder_path": "/workspace/paigufan",
+   "citation_count": 55
+  },
+  {
+   "dish_slug": "shimuyuzhou",
+   "dish_name": "虱目魚粥",
+   "ep_range": "EP121–125",
+   "folder_path": "/workspace/shimuyuzhou",
+   "citation_count": 108
+  },
+  {
+   "dish_slug": "douhua",
+   "dish_name": "豆花",
+   "ep_range": "EP126–130",
+   "folder_path": "/workspace/douhua",
+   "citation_count": 88
+  },
+  {
+   "dish_slug": "choudoufu",
+   "dish_name": "臭豆腐",
+   "ep_range": "EP131–135",
+   "folder_path": "/workspace/choudoufu",
+   "citation_count": 54
+  },
+  {
+   "dish_slug": "doujiangshaobing",
+   "dish_name": "豆漿與燒餅油條",
+   "ep_range": "EP136–140",
+   "folder_path": "/workspace/doujiangshaobing",
+   "citation_count": 31
+  },
+  {
+   "dish_slug": "danbing",
+   "dish_name": "蛋餅",
+   "ep_range": "EP141–145",
+   "folder_path": "/workspace/danbing",
+   "citation_count": 80
+  },
+  {
+   "dish_slug": "fantuan",
+   "dish_name": "飯糰",
+   "ep_range": "EP146–150",
+   "folder_path": "/workspace/fantuan",
+   "citation_count": 105
+  },
+  {
+   "dish_slug": "guabao",
+   "dish_name": "刈包",
+   "ep_range": "EP151–155",
+   "folder_path": "/workspace/guabao",
+   "citation_count": 103
+  },
+  {
+   "dish_slug": "runbing",
+   "dish_name": "潤餅",
+   "ep_range": "EP156–160",
+   "folder_path": "/workspace/runbing",
+   "citation_count": 90
+  }
+ ],
+ "crops": [
+  {
+   "crop_key": "indica",
+   "crop_name": "在來米（硬秈）",
+   "aliases": "在來米、秈米、硬秈、在來"
+  },
+  {
+   "crop_key": "glutinous",
+   "crop_name": "糯米",
+   "aliases": "糯米、長糯、圓糯"
+  },
+  {
+   "crop_key": "japonica",
+   "crop_name": "蓬萊米（稉米）",
+   "aliases": "蓬萊米、稉米、蓬萊"
+  },
+  {
+   "crop_key": "pork",
+   "crop_name": "豬肉",
+   "aliases": "豬肉、豬、五花肉、豬絞肉、排骨、豬小腸"
+  },
+  {
+   "crop_key": "beef",
+   "crop_name": "牛肉",
+   "aliases": "牛肉、牛"
+  },
+  {
+   "crop_key": "chicken",
+   "crop_name": "雞肉（土雞）",
+   "aliases": "雞肉、土雞、雞"
+  },
+  {
+   "crop_key": "turkey",
+   "crop_name": "火雞",
+   "aliases": "火雞、火雞肉"
+  },
+  {
+   "crop_key": "duck",
+   "crop_name": "鴨肉",
+   "aliases": "鴨肉、鴨、番鴨、土番鴨"
+  },
+  {
+   "crop_key": "goat",
+   "crop_name": "羊肉",
+   "aliases": "羊肉、羊、山羊"
+  },
+  {
+   "crop_key": "oyster",
+   "crop_name": "蚵仔（牡蠣）",
+   "aliases": "蚵仔、牡蠣、蚵"
+  },
+  {
+   "crop_key": "milkfish",
+   "crop_name": "虱目魚",
+   "aliases": "虱目魚"
+  },
+  {
+   "crop_key": "eel",
+   "crop_name": "鱔魚",
+   "aliases": "鱔魚、黃鱔"
+  },
+  {
+   "crop_key": "shallot",
+   "crop_name": "紅蔥頭",
+   "aliases": "紅蔥頭、分蔥、油蔥"
+  },
+  {
+   "crop_key": "scallion",
+   "crop_name": "青蔥",
+   "aliases": "青蔥、蔥"
+  },
+  {
+   "crop_key": "shiitake",
+   "crop_name": "香菇",
+   "aliases": "香菇"
+  },
+  {
+   "crop_key": "driedshrimp",
+   "crop_name": "蝦米（金鉤蝦）",
+   "aliases": "蝦米、金鉤蝦"
+  },
+  {
+   "crop_key": "duckegg",
+   "crop_name": "鴨蛋",
+   "aliases": "鴨蛋"
+  },
+  {
+   "crop_key": "egg",
+   "crop_name": "雞蛋",
+   "aliases": "雞蛋、蛋"
+  },
+  {
+   "crop_key": "sesame",
+   "crop_name": "芝麻（胡麻、麻油）",
+   "aliases": "芝麻、胡麻、麻油、黑麻油、麻醬"
+  },
+  {
+   "crop_key": "wheat",
+   "crop_name": "小麥（麵粉）",
+   "aliases": "小麥、麵粉"
+  },
+  {
+   "crop_key": "sweetpotato",
+   "crop_name": "甘藷（地瓜、地瓜粉）",
+   "aliases": "甘藷、地瓜、地瓜粉、番薯粉"
+  },
+  {
+   "crop_key": "bamboo",
+   "crop_name": "竹筍",
+   "aliases": "竹筍、筍"
+  },
+  {
+   "crop_key": "soybean",
+   "crop_name": "大豆（黃豆）",
+   "aliases": "大豆、黃豆"
+  },
+  {
+   "crop_key": "peanut",
+   "crop_name": "花生",
+   "aliases": "花生、落花生、花生粉"
+  },
+  {
+   "crop_key": "cabbage",
+   "crop_name": "高麗菜",
+   "aliases": "高麗菜、甘藍"
+  },
+  {
+   "crop_key": "lotus",
+   "crop_name": "蓮子",
+   "aliases": "蓮子"
+  },
+  {
+   "crop_key": "yam",
+   "crop_name": "山藥（淮山）",
+   "aliases": "山藥、淮山"
+  },
+  {
+   "crop_key": "jobs_tears",
+   "crop_name": "薏仁（薏苡）",
+   "aliases": "薏仁、薏苡"
+  },
+  {
+   "crop_key": "ginger",
+   "crop_name": "薑（老薑）",
+   "aliases": "薑、老薑、薑母"
+  },
+  {
+   "crop_key": "danggui",
+   "crop_name": "當歸",
+   "aliases": "當歸"
+  },
+  {
+   "crop_key": "mustard",
+   "crop_name": "芥菜（酸菜）",
+   "aliases": "芥菜、酸菜"
+  },
+  {
+   "crop_key": "radish",
+   "crop_name": "蘿蔔（菜脯）",
+   "aliases": "蘿蔔、菜脯、蘿蔔乾"
+  },
+  {
+   "crop_key": "soy_sauce",
+   "crop_name": "黑豆醬油（蔭油）",
+   "aliases": "醬油、黑豆醬油、蔭油、黑豆"
+  }
+ ],
+ "dish_crop": [
+  {
+   "dish_slug": "lurou",
+   "crop_key": "pork",
+   "role": "主原料",
+   "source_ids": "1",
+   "source_dedup_keys": "title:e07ee0bcea1437a9",
+   "evidence_ref": "/workspace/lurou_research.md",
+   "note": "教育部台語辭典所列做法用豬絞肉"
+  },
+  {
+   "dish_slug": "lurou",
+   "crop_key": "shallot",
+   "role": "配料",
+   "source_ids": "1,152",
+   "source_dedup_keys": "title:e07ee0bcea1437a9|url:https://fae.moa.gov.tw/map/food_item.php?id=408&type=AS02",
+   "evidence_ref": "/workspace/lurou_research.md",
+   "note": "紅蔥頭"
+  },
+  {
+   "dish_slug": "lurou",
+   "crop_key": "soy_sauce",
+   "role": "配料",
+   "source_ids": "",
+   "source_dedup_keys": "",
+   "evidence_ref": "/workspace/lurou_research.md",
+   "note": "醬油；雲林縣政府把米、肉、醬油列為一碗滷肉飯的三大元素"
+  },
+  {
+   "dish_slug": "lurou",
+   "crop_key": "japonica",
+   "role": "主原料",
+   "source_ids": "",
+   "source_dedup_keys": "",
+   "evidence_ref": "/workspace/lurou_research.md",
+   "note": "研究筆記：蓬萊米是現在大宗米種，但沒有來源證實滷肉飯店家用哪一種米【推論】"
+  },
+  {
+   "dish_slug": "beefnoodle",
+   "crop_key": "beef",
+   "role": "主原料",
+   "source_ids": "34,47",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/map/food_item.php?local_id=261&type=AS02|url:https://naif.org.tw/pda/industrialDetail.aspx?forewordID=1828",
+   "evidence_ref": "/workspace/beefnoodle/research",
+   "note": ""
+  },
+  {
+   "dish_slug": "beefnoodle",
+   "crop_key": "wheat",
+   "role": "主原料",
+   "source_ids": "29,39",
+   "source_dedup_keys": "url:https://drnh.gov.tw/var/file/3/1003/img/33/461781464.pdf|url:https://seed.agron.ntu.edu.tw/cropsci/wheat/wheatmil.htm",
+   "evidence_ref": "/workspace/beefnoodle/research",
+   "note": "麵條用麵粉；1950 年代背景為進口小麥"
+  },
+  {
+   "dish_slug": "wanguo",
+   "crop_key": "indica",
+   "role": "主原料",
+   "source_ids": "55,60",
+   "source_dedup_keys": "url:https://kmweb.moa.gov.tw/knowledgebase.php?func=2&id=420096|url:https://agrstat.moa.gov.tw/moasdweb/book/Book_File.ashx?chapter_id=1440_10_2",
+   "evidence_ref": "/workspace/wanguo/research",
+   "note": "製粿用在來米（硬秈）"
+  },
+  {
+   "dish_slug": "oajian",
+   "crop_key": "oyster",
+   "role": "主原料",
+   "source_ids": "107,111",
+   "source_dedup_keys": "url:https://fa.gov.tw/view.php?id=31&theme=FS_AR|url:https://fae.moa.gov.tw/map/food_item.php?id=177&type=AS08",
+   "evidence_ref": "/workspace/oajian/research",
+   "note": ""
+  },
+  {
+   "dish_slug": "oajian",
+   "crop_key": "sweetpotato",
+   "role": "主原料",
+   "source_ids": "101,103",
+   "source_dedup_keys": "url:https://taigi.fhl.net/dict/search.php?DETAIL=1&LIMIT=id%3D42912&graph=2|url:https://smiletaiwan.cw.com.tw/article/1662",
+   "evidence_ref": "/workspace/oajian/research/ep16.md",
+   "note": "番薯粉打漿；鄭成功傳說本身被作者當傳說處理"
+  },
+  {
+   "dish_slug": "youfan",
+   "crop_key": "glutinous",
+   "role": "主原料",
+   "source_ids": "148,149",
+   "source_dedup_keys": "url:https://moa.gov.tw/ws.php?id=2445710|url:https://food.ltn.com.tw/article/7370",
+   "evidence_ref": "/workspace/youfan/research",
+   "note": ""
+  },
+  {
+   "dish_slug": "youfan",
+   "crop_key": "shallot",
+   "role": "配料",
+   "source_ids": "151,152",
+   "source_dedup_keys": "url:https://kmweb.moa.gov.tw/subject/subject.php?id=23366|url:https://fae.moa.gov.tw/map/food_item.php?id=408&type=AS02",
+   "evidence_ref": "/workspace/youfan/research/ep32.md",
+   "note": ""
+  },
+  {
+   "dish_slug": "youfan",
+   "crop_key": "shiitake",
+   "role": "配料",
+   "source_ids": "155",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/map/food_item.php?local_id=179&type=AS02",
+   "evidence_ref": "/workspace/youfan/research/ep32.md",
+   "note": ""
+  },
+  {
+   "dish_slug": "youfan",
+   "crop_key": "driedshrimp",
+   "role": "配料",
+   "source_ids": "157",
+   "source_dedup_keys": "url:https://newsmarket.com.tw/blog/243317",
+   "evidence_ref": "/workspace/youfan/research",
+   "note": "南方澳金鉤蝦"
+  },
+  {
+   "dish_slug": "youfan",
+   "crop_key": "pork",
+   "role": "配料",
+   "source_ids": "",
+   "source_dedup_keys": "",
+   "evidence_ref": "/workspace/youfan/research",
+   "note": "油飯配料豬肉，見油飯研究"
+  },
+  {
+   "dish_slug": "qiezaimian",
+   "crop_key": "wheat",
+   "role": "主原料",
+   "source_ids": "219",
+   "source_dedup_keys": "url:https://foodnext.net/issue/paper/4975367931",
+   "evidence_ref": "/workspace/qiezaimian/research",
+   "note": "麵條製作（加鹽、加鹼）"
+  },
+  {
+   "dish_slug": "qiezaimian",
+   "crop_key": "pork",
+   "role": "配料",
+   "source_ids": "226,229",
+   "source_dedup_keys": "url:https://news.tvbs.com.tw/local/17592|url:https://fetnet.net/content/cbu/tw/lifecircle/life/2024/05/twLocalDishes.html",
+   "evidence_ref": "/workspace/qiezaimian/research",
+   "note": "大骨湯、黑白切豬肉部位"
+  },
+  {
+   "dish_slug": "sishentang",
+   "crop_key": "yam",
+   "role": "主原料",
+   "source_ids": "318,341",
+   "source_dedup_keys": "title:6bf370046da8e33e|title:8409e657f6a34030",
+   "evidence_ref": "/workspace/sishentang/research/sources.md",
+   "note": "淮山／山藥"
+  },
+  {
+   "dish_slug": "sishentang",
+   "crop_key": "lotus",
+   "role": "主原料",
+   "source_ids": "317,339",
+   "source_dedup_keys": "title:2b6821c059bb5171|title:5ddd667d65975bef",
+   "evidence_ref": "/workspace/sishentang/research/sources.md",
+   "note": ""
+  },
+  {
+   "dish_slug": "sishentang",
+   "crop_key": "jobs_tears",
+   "role": "配料",
+   "source_ids": "320,345",
+   "source_dedup_keys": "title:ddb8c5eaee4ee0a2|title:ef781d493882bbda",
+   "evidence_ref": "/workspace/sishentang/research/sources.md",
+   "note": "攤販常用薏仁取代茯苓"
+  },
+  {
+   "dish_slug": "sishentang",
+   "crop_key": "pork",
+   "role": "主原料",
+   "source_ids": "",
+   "source_dedup_keys": "",
+   "evidence_ref": "/workspace/sishentang/research/sources.md",
+   "note": "豬小腸或豬肚"
+  },
+  {
+   "dish_slug": "jiangmuya",
+   "crop_key": "duck",
+   "role": "主原料",
+   "source_ids": "367,380",
+   "source_dedup_keys": "url:https://sutian.moe.edu.tw/zh-hant/su/12356|url:https://fae.moa.gov.tw/files/topics/3007/A02_2.pdf",
+   "evidence_ref": "/workspace/jiangmuya/research/ep37.md",
+   "note": "童身的雄性正番鴨；市面以土番鴨為主"
+  },
+  {
+   "dish_slug": "jiangmuya",
+   "crop_key": "ginger",
+   "role": "主原料",
+   "source_ids": "382",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/theme_data.php?id=4483&sub_theme=knowledge&theme=topics",
+   "evidence_ref": "/workspace/jiangmuya/research/ep37.md",
+   "note": "薑母＝老薑"
+  },
+  {
+   "dish_slug": "jiangmuya",
+   "crop_key": "sesame",
+   "role": "配料",
+   "source_ids": "378",
+   "source_dedup_keys": "url:https://book.tndais.gov.tw/Magazine/mag115/115-1.pdf",
+   "evidence_ref": "/workspace/jiangmuya/research/ep37.md",
+   "note": "黑麻油"
+  },
+  {
+   "dish_slug": "yangroulu",
+   "crop_key": "goat",
+   "role": "主原料",
+   "source_ids": "403,117",
+   "source_dedup_keys": "url:https://kmweb.moa.gov.tw/knowledgebase.php?func=1&id=9610&type=13076|url:https://agrstat.moa.gov.tw/moasdweb/book/Book_File.ashx?chapter_id=1440_42_2",
+   "evidence_ref": "/workspace/yangroulu/research/ep42.md",
+   "note": "國產以山羊為主；羊肉供給多靠進口"
+  },
+  {
+   "dish_slug": "mayouji",
+   "crop_key": "chicken",
+   "role": "主原料",
+   "source_ids": "432,433",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/map/food_item.php?id=275&type=AS08|url:https://fae.moa.gov.tw/theme_data.php?id=298&sub_theme=hot_news&theme=news",
+   "evidence_ref": "/workspace/mayouji/research/ep47.md",
+   "note": "土雞"
+  },
+  {
+   "dish_slug": "mayouji",
+   "crop_key": "sesame",
+   "role": "主原料",
+   "source_ids": "431,378",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/map/food_item.php?id=104&type=AS08|url:https://book.tndais.gov.tw/Magazine/mag115/115-1.pdf",
+   "evidence_ref": "/workspace/mayouji/research/ep47.md",
+   "note": "麻油"
+  },
+  {
+   "dish_slug": "mayouji",
+   "crop_key": "ginger",
+   "role": "主原料",
+   "source_ids": "366,436",
+   "source_dedup_keys": "url:https://sutian.moe.edu.tw/zh-hant/su/12355|url:https://fae.moa.gov.tw/theme_data.php?id=1795&sub_theme=knowledge&theme=topics",
+   "evidence_ref": "/workspace/mayouji/research",
+   "note": ""
+  },
+  {
+   "dish_slug": "tangyuan",
+   "crop_key": "glutinous",
+   "role": "主原料",
+   "source_ids": "467,476",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/theme_data.php?id=4252&sub_theme=knowledge&theme=topics|url:https://sutian.moe.edu.tw/zh-hant/su/9369",
+   "evidence_ref": "/workspace/tangyuan/research",
+   "note": "澎湖知識平台另記糯米加蓬萊米的做法"
+  },
+  {
+   "dish_slug": "migao",
+   "crop_key": "glutinous",
+   "role": "主原料",
+   "source_ids": "172,509",
+   "source_dedup_keys": "url:https://afa.gov.tw/cht/index.php?article_id=33662&code=list&flag=detail&ids=307|url:https://news.cts.com.tw/cts/life/202503/202503142448292.html",
+   "evidence_ref": "/workspace/migao/research/ep57.md",
+   "note": ""
+  },
+  {
+   "dish_slug": "jiroufan",
+   "crop_key": "turkey",
+   "role": "主原料",
+   "source_ids": "527,528",
+   "source_dedup_keys": "url:https://naif.org.tw/pda/industrialDetail.aspx?forewordID=2966|url:https://agriharvest.tw/archives/107604",
+   "evidence_ref": "/workspace/jiroufan/research",
+   "note": ""
+  },
+  {
+   "dish_slug": "jiroufan",
+   "crop_key": "japonica",
+   "role": "主原料",
+   "source_ids": "519",
+   "source_dedup_keys": "url:https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceFeature",
+   "evidence_ref": "/workspace/jiroufan/research/ep62.md",
+   "note": "嘉義火雞肉飯大多選用西螺米"
+  },
+  {
+   "dish_slug": "jiroufan",
+   "crop_key": "shallot",
+   "role": "配料",
+   "source_ids": "530",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/map/food_item.php?id=408&type=AS03",
+   "evidence_ref": "/workspace/jiroufan/research/ep62.md",
+   "note": "油蔥酥"
+  },
+  {
+   "dish_slug": "jiroufan",
+   "crop_key": "soy_sauce",
+   "role": "配料",
+   "source_ids": "519",
+   "source_dedup_keys": "url:https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceFeature",
+   "evidence_ref": "/workspace/jiroufan/research/ep62.md",
+   "note": "黑豆醬油"
+  },
+  {
+   "dish_slug": "chaomifen",
+   "crop_key": "indica",
+   "role": "主原料",
+   "source_ids": "570,571",
+   "source_dedup_keys": "url:https://kmweb.moa.gov.tw/redirect_files.php?id=448868&theme=knowledgebase|url:https://tcdares.gov.tw/upload/tdais/files/news/11523/TC04-94.pdf",
+   "evidence_ref": "/workspace/chaomifen/research/sources.md",
+   "note": "硬秈品種米粉絲"
+  },
+  {
+   "dish_slug": "mitaimu",
+   "crop_key": "indica",
+   "role": "主原料",
+   "source_ids": "612",
+   "source_dedup_keys": "url:https://fcrm.com.tw/site/eatricetw/fsproduct/detail/687",
+   "evidence_ref": "/workspace/mitaimu/research/sources.md",
+   "note": "在來米製品"
+  },
+  {
+   "dish_slug": "bantiao",
+   "crop_key": "indica",
+   "role": "主原料",
+   "source_ids": "644,643",
+   "source_dedup_keys": "url:https://tcdares.gov.tw/upload/tdais/files/web_structure/10563/TC02-126-18.pdf|url:https://kdais.gov.tw/upload/kdais/files/web_structure/418/k100-02a.pdf",
+   "evidence_ref": "/workspace/bantiao/research/sources.md",
+   "note": "在來米；高雄秈7號多用於客家粄條"
+  },
+  {
+   "dish_slug": "yimian",
+   "crop_key": "wheat",
+   "role": "主原料",
+   "source_ids": "675",
+   "source_dedup_keys": "url:https://fas.usda.gov/data/gain/2024/04/taiwan-grain-and-feed-annual",
+   "evidence_ref": "/workspace/yimian/research/sources.md",
+   "note": ""
+  },
+  {
+   "dish_slug": "yimian",
+   "crop_key": "duckegg",
+   "role": "主原料",
+   "source_ids": "670,671",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/map/food_item.php?id=374&type=AS03|url:https://fae.moa.gov.tw/files/topics/1145/A02_2.pdf",
+   "evidence_ref": "/workspace/yimian/research/sources.md",
+   "note": "早期用鴨蛋"
+  },
+  {
+   "dish_slug": "majiangmian",
+   "crop_key": "sesame",
+   "role": "主原料",
+   "source_ids": "690,692",
+   "source_dedup_keys": "url:https://afa.gov.tw/tnfd/index.php?article_id=21907&code=list&flag=detail&ids=3372|url:https://kmweb.moa.gov.tw/subject/subject.php?id=40450",
+   "evidence_ref": "/workspace/majiangmian/research/sources.md",
+   "note": "麻醬"
+  },
+  {
+   "dish_slug": "majiangmian",
+   "crop_key": "wheat",
+   "role": "主原料",
+   "source_ids": "721",
+   "source_dedup_keys": "url:https://life.shanfeng.com.tw/台灣麵食發展歷史",
+   "evidence_ref": "/workspace/majiangmian/research/sources.md",
+   "note": "麵條；來源為台灣麵食發展史"
+  },
+  {
+   "dish_slug": "mianxian",
+   "crop_key": "wheat",
+   "role": "主原料",
+   "source_ids": "751,778",
+   "source_dedup_keys": "url:https://rhythmsmonthly.com?p=37523|url:https://pmc.ncbi.nlm.nih.gov/articles/PMC12385723",
+   "evidence_ref": "/workspace/mianxian/research/sources.md",
+   "note": "麵粉、鹽、水"
+  },
+  {
+   "dish_slug": "mianxian",
+   "crop_key": "oyster",
+   "role": "配料",
+   "source_ids": "798,768",
+   "source_dedup_keys": "url:https://fa.gov.tw|url:https://udn.com/news/story/7326/9556835",
+   "evidence_ref": "/workspace/mianxian/research/sources.md",
+   "note": "蚵仔麵線"
+  },
+  {
+   "dish_slug": "mianxian",
+   "crop_key": "pork",
+   "role": "配料",
+   "source_ids": "763,779",
+   "source_dedup_keys": "url:https://agrifood.life/archives/2597|url:https://pmc.ncbi.nlm.nih.gov/articles/PMC13503079",
+   "evidence_ref": "/workspace/mianxian/research",
+   "note": "大腸麵線"
+  },
+  {
+   "dish_slug": "dangguiyamianxian",
+   "crop_key": "duck",
+   "role": "主原料",
+   "source_ids": "380",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/files/topics/3007/A02_2.pdf",
+   "evidence_ref": "/workspace/dangguiyamianxian/research/sources.md",
+   "note": ""
+  },
+  {
+   "dish_slug": "dangguiyamianxian",
+   "crop_key": "danggui",
+   "role": "配料",
+   "source_ids": "816,815",
+   "source_dedup_keys": "url:https://hdares.gov.tw/theme_data.php?id=10130&sub_theme=agri&theme=news|url:https://kmweb.moa.gov.tw/subject/subject.php?id=37471",
+   "evidence_ref": "/workspace/dangguiyamianxian/research/sources.md",
+   "note": "台灣中藥材多仰賴進口"
+  },
+  {
+   "dish_slug": "dangguiyamianxian",
+   "crop_key": "wheat",
+   "role": "主原料",
+   "source_ids": "751",
+   "source_dedup_keys": "url:https://rhythmsmonthly.com?p=37523",
+   "evidence_ref": "/workspace/dangguiyamianxian/research",
+   "note": "麵線"
+  },
+  {
+   "dish_slug": "guoshaoyimian",
+   "crop_key": "wheat",
+   "role": "主原料",
+   "source_ids": "675",
+   "source_dedup_keys": "url:https://fas.usda.gov/data/gain/2024/04/taiwan-grain-and-feed-annual",
+   "evidence_ref": "/workspace/guoshaoyimian/research",
+   "note": "意麵，複用意麵系列小麥資料"
+  },
+  {
+   "dish_slug": "guoshaoyimian",
+   "crop_key": "duckegg",
+   "role": "配料",
+   "source_ids": "670",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/map/food_item.php?id=374&type=AS03",
+   "evidence_ref": "/workspace/guoshaoyimian/research",
+   "note": "複用意麵系列鴨蛋資料"
+  },
+  {
+   "dish_slug": "shanyuyimian",
+   "crop_key": "eel",
+   "role": "主原料",
+   "source_ids": "893,902",
+   "source_dedup_keys": "url:https://fa.gov.tw/book/fishlibrary/files/assets/basic-html/page-267.html|url:https://chinatimes.com/newspapers/20210131000441-260107",
+   "evidence_ref": "/workspace/shanyuyimian/research/sources.md",
+   "note": "現今多靠進口"
+  },
+  {
+   "dish_slug": "shanyuyimian",
+   "crop_key": "wheat",
+   "role": "主原料",
+   "source_ids": "675",
+   "source_dedup_keys": "url:https://fas.usda.gov/data/gain/2024/04/taiwan-grain-and-feed-annual",
+   "evidence_ref": "/workspace/shanyuyimian/research",
+   "note": "意麵"
+  },
+  {
+   "dish_slug": "rouyuan",
+   "crop_key": "sweetpotato",
+   "role": "主原料",
+   "source_ids": "950,958",
+   "source_dedup_keys": "url:https://sutian.moe.edu.tw/zh-hant/tshiau?lui=tai_su&tsha=%E8%82%89%E5%9C%93|url:https://kmweb.moa.gov.tw/subject/subject.php?id=19315",
+   "evidence_ref": "/workspace/rouyuan/research/sources.md",
+   "note": "番薯粉／地瓜粉"
+  },
+  {
+   "dish_slug": "rouyuan",
+   "crop_key": "indica",
+   "role": "配料",
+   "source_ids": "950",
+   "source_dedup_keys": "url:https://sutian.moe.edu.tw/zh-hant/tshiau?lui=tai_su&tsha=%E8%82%89%E5%9C%93",
+   "evidence_ref": "/workspace/rouyuan/research/sources.md",
+   "note": "米漿"
+  },
+  {
+   "dish_slug": "rouyuan",
+   "crop_key": "pork",
+   "role": "主原料",
+   "source_ids": "972",
+   "source_dedup_keys": "url:https://taisugar.com.tw/monthly/CPN.aspx?ms=1498&p=13389250&s=13389273",
+   "evidence_ref": "/workspace/rouyuan/research",
+   "note": ""
+  },
+  {
+   "dish_slug": "rouyuan",
+   "crop_key": "bamboo",
+   "role": "配料",
+   "source_ids": "975,976",
+   "source_dedup_keys": "url:https://afa.gov.tw/tnfd/index.php?article_id=21541&code=list&flag=detail&ids=3371|url:https://fae.moa.gov.tw/map/food_item.php?id=97&type=AS04",
+   "evidence_ref": "/workspace/rouyuan/scripts/ep119_v1.md",
+   "note": ""
+  },
+  {
+   "dish_slug": "paigufan",
+   "crop_key": "pork",
+   "role": "主原料",
+   "source_ids": "1027,1028",
+   "source_dedup_keys": "url:https://kmweb.moa.gov.tw/subject/subject.php?id=20812|url:https://kmweb.moa.gov.tw/subject/subject.php?id=20824",
+   "evidence_ref": "/workspace/paigufan/research/sources.md",
+   "note": "排骨"
+  },
+  {
+   "dish_slug": "paigufan",
+   "crop_key": "sweetpotato",
+   "role": "配料",
+   "source_ids": "1049",
+   "source_dedup_keys": "url:https://uptogo.com.tw/%E7%BE%8E%E9%A3%9F/%E7%83%B9%E9%A3%AA%E6%96%99%E7%90%86/%E7%82%B8%E6%8E%92%E9%AA%A8%E6%98%AF%E7%94%A8%E5%9C%B0%E7%93%9C%E7%B2%89%E5%97%8E%EF%BC%9F",
+   "evidence_ref": "/workspace/paigufan/research/sources.md",
+   "note": "炸排骨用地瓜粉"
+  },
+  {
+   "dish_slug": "shimuyuzhou",
+   "crop_key": "milkfish",
+   "role": "主原料",
+   "source_ids": "1109,1093",
+   "source_dedup_keys": "title:3266296ea5c5e3d2|title:9d25832d17fd36e2",
+   "evidence_ref": "/workspace/shimuyuzhou/research/sources.md",
+   "note": ""
+  },
+  {
+   "dish_slug": "douhua",
+   "crop_key": "soybean",
+   "role": "主原料",
+   "source_ids": "1203,1195",
+   "source_dedup_keys": "title:f3242f8d62903b5a|title:8c487396919a8535",
+   "evidence_ref": "/workspace/douhua/research/sources.md",
+   "note": ""
+  },
+  {
+   "dish_slug": "douhua",
+   "crop_key": "peanut",
+   "role": "配料",
+   "source_ids": "1239",
+   "source_dedup_keys": "title:e3503fca8490a546",
+   "evidence_ref": "/workspace/douhua/scripts/fact_check_v1.md",
+   "note": "花生"
+  },
+  {
+   "dish_slug": "choudoufu",
+   "crop_key": "soybean",
+   "role": "主原料",
+   "source_ids": "1251,1262",
+   "source_dedup_keys": "url:https://zh.wikipedia.org/zh-tw/豆腐|title:3ccaa562afe19f5e",
+   "evidence_ref": "/workspace/choudoufu/research/sources.md",
+   "note": "豆腐由大豆製成"
+  },
+  {
+   "dish_slug": "doujiangshaobing",
+   "crop_key": "soybean",
+   "role": "主原料",
+   "source_ids": "1203,1210",
+   "source_dedup_keys": "title:f3242f8d62903b5a|title:0da7c21e0c6b2ffb",
+   "evidence_ref": "/workspace/doujiangshaobing/research/sources.md",
+   "note": "豆漿；複用豆花系列大豆資料，該系列的大豆來源未單獨匯入本菜"
+  },
+  {
+   "dish_slug": "danbing",
+   "crop_key": "egg",
+   "role": "主原料",
+   "source_ids": "1383",
+   "source_dedup_keys": "title:426a68b187e689ee",
+   "evidence_ref": "/workspace/danbing/research",
+   "note": ""
+  },
+  {
+   "dish_slug": "danbing",
+   "crop_key": "wheat",
+   "role": "主原料",
+   "source_ids": "1361,1362",
+   "source_dedup_keys": "title:abee290c5db7244b|title:28efcdc1f21c90ca",
+   "evidence_ref": "/workspace/danbing/research/sources.md",
+   "note": "麵粉／粉漿"
+  },
+  {
+   "dish_slug": "danbing",
+   "crop_key": "scallion",
+   "role": "配料",
+   "source_ids": "1378",
+   "source_dedup_keys": "title:ca129320614e1bf4",
+   "evidence_ref": "/workspace/danbing/research",
+   "note": ""
+  },
+  {
+   "dish_slug": "fantuan",
+   "crop_key": "glutinous",
+   "role": "主原料",
+   "source_ids": "1466,1478",
+   "source_dedup_keys": "title:7800e8883f09eeb8|title:6dd4d5bbd1c5ad30",
+   "evidence_ref": "/workspace/fantuan/research",
+   "note": ""
+  },
+  {
+   "dish_slug": "fantuan",
+   "crop_key": "radish",
+   "role": "配料",
+   "source_ids": "1490,1489",
+   "source_dedup_keys": "title:364d5636011266dd|title:a212d3c232494c55",
+   "evidence_ref": "/workspace/fantuan/research/sources.md",
+   "note": "菜脯"
+  },
+  {
+   "dish_slug": "guabao",
+   "crop_key": "wheat",
+   "role": "主原料",
+   "source_ids": "1574,1575",
+   "source_dedup_keys": "title:d4e2ba1e46441528|title:b41b0c9e2b2a90d1",
+   "evidence_ref": "/workspace/guabao/research/sources.md",
+   "note": "中筋麵粉"
+  },
+  {
+   "dish_slug": "guabao",
+   "crop_key": "pork",
+   "role": "主原料",
+   "source_ids": "1566,1587",
+   "source_dedup_keys": "title:e49297cd79ee0cbf|title:f1675161cfd761e0",
+   "evidence_ref": "/workspace/guabao/research",
+   "note": "五花肉"
+  },
+  {
+   "dish_slug": "guabao",
+   "crop_key": "mustard",
+   "role": "配料",
+   "source_ids": "1591",
+   "source_dedup_keys": "title:ce6b3dca5da64bd2",
+   "evidence_ref": "/workspace/guabao/research/sources.md",
+   "note": "酸菜"
+  },
+  {
+   "dish_slug": "guabao",
+   "crop_key": "peanut",
+   "role": "配料",
+   "source_ids": "1570",
+   "source_dedup_keys": "title:91b29bede0f34f7d",
+   "evidence_ref": "/workspace/guabao/research",
+   "note": "花生粉"
+  },
+  {
+   "dish_slug": "runbing",
+   "crop_key": "wheat",
+   "role": "主原料",
+   "source_ids": "1660,1698",
+   "source_dedup_keys": "title:bd91985d51ede6cb|title:a57423723c8ba419",
+   "evidence_ref": "/workspace/runbing/research",
+   "note": "麵粉抹皮"
+  },
+  {
+   "dish_slug": "runbing",
+   "crop_key": "cabbage",
+   "role": "配料",
+   "source_ids": "1683",
+   "source_dedup_keys": "title:1eb3f08bbb3c9ab8",
+   "evidence_ref": "/workspace/runbing/research/sources.md",
+   "note": ""
+  },
+  {
+   "dish_slug": "runbing",
+   "crop_key": "peanut",
+   "role": "配料",
+   "source_ids": "1684,1686",
+   "source_dedup_keys": "title:23550cde9311aa03|title:6fb909ef9e074953",
+   "evidence_ref": "/workspace/runbing/research",
+   "note": ""
+  }
+ ],
+ "crop_region": [
+  {
+   "id": 1,
+   "crop_key": "indica",
+   "regions": "嘉義縣、屏東縣",
+   "claim": "2025 年硬秈稻收穫面積嘉義縣 464 公頃全國最多，屏東縣 459 公頃第二，兩縣合計近八成",
+   "source_ids": "60",
+   "source_dedup_keys": "url:https://agrstat.moa.gov.tw/moasdweb/book/Book_File.ashx?chapter_id=1440_10_2",
+   "evidence_ref": "/workspace/wanguo/research/ep12.md"
+  },
+  {
+   "id": 2,
+   "crop_key": "indica",
+   "regions": "嘉義地區",
+   "claim": "台中秈17號多栽培於嘉義地區，常用於加工米食",
+   "source_ids": "55",
+   "source_dedup_keys": "url:https://kmweb.moa.gov.tw/knowledgebase.php?func=2&id=420096",
+   "evidence_ref": "/workspace/wanguo/research/ep12.md"
+  },
+  {
+   "id": 3,
+   "crop_key": "indica",
+   "regions": "高屏地區",
+   "claim": "高雄秈7號多栽培於高屏地區，多用於客家粄條",
+   "source_ids": "643",
+   "source_dedup_keys": "url:https://kdais.gov.tw/upload/kdais/files/web_structure/418/k100-02a.pdf",
+   "evidence_ref": "/workspace/wanguo/research/ep12.md"
+  },
+  {
+   "id": 4,
+   "crop_key": "glutinous",
+   "regions": "中南部",
+   "claim": "農糧署：糯米產區集中於中南部",
+   "source_ids": "172",
+   "source_dedup_keys": "url:https://afa.gov.tw/cht/index.php?article_id=33662&code=list&flag=detail&ids=307",
+   "evidence_ref": "/workspace/migao/research/ep57.md"
+  },
+  {
+   "id": 5,
+   "crop_key": "glutinous",
+   "regions": "彰化縣、雲林縣",
+   "claim": "2013 年二期作開放資料：長糯收穫面積約 84% 在代碼 10007，圓糯約 50% 在代碼 10009；縣市對應（彰化、雲林）是依標準代碼的推論，且只是舊的一期作資料",
+   "source_ids": "516",
+   "source_dedup_keys": "url:https://data.gov.tw/dataset/95741",
+   "evidence_ref": "/workspace/migao/research/ep57.md"
+  },
+  {
+   "id": 6,
+   "crop_key": "japonica",
+   "regions": "雲林西螺",
+   "claim": "嘉義火雞肉飯大多選用西螺米；雲林縣政府把米列為滷肉飯元素之一",
+   "source_ids": "519",
+   "source_dedup_keys": "url:https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceFeature",
+   "evidence_ref": "/workspace/jiroufan/research/ep62.md"
+  },
+  {
+   "id": 7,
+   "crop_key": "pork",
+   "regions": "雲林縣、屏東縣、彰化縣、臺南市",
+   "claim": "2025 年屠宰豬隻：雲林縣 2,101,184 頭約占 30%，其次屏東、彰化、臺南；這是屠宰場所在地，不等於養豬場所在地",
+   "source_ids": "",
+   "source_dedup_keys": "",
+   "evidence_ref": "/workspace/lurou_research.md"
+  },
+  {
+   "id": 8,
+   "crop_key": "beef",
+   "regions": "臺南善化",
+   "claim": "善化與牛的淵源可追溯兩百年前，善化牛墟昔日交易耕牛；研究筆記另記國內牛肉多為淘汰乳牛",
+   "source_ids": "34",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/map/food_item.php?local_id=261&type=AS02",
+   "evidence_ref": "/workspace/beefnoodle/research/ep10.md"
+  },
+  {
+   "id": 9,
+   "crop_key": "turkey",
+   "regions": "雲林縣、臺南市、嘉義縣",
+   "claim": "111 年第 3 季：火雞在養量雲林縣 59.51%、臺南市 22.87%、嘉義縣 14.30%，三縣市合計 96.68%",
+   "source_ids": "528",
+   "source_dedup_keys": "url:https://agriharvest.tw/archives/107604",
+   "evidence_ref": "/workspace/jiroufan/research/src/agriharvest_107604_webfetch.md"
+  },
+  {
+   "id": 10,
+   "crop_key": "duck",
+   "regions": "雲林縣、屏東縣、彰化縣",
+   "claim": "民國 109–111 年畜禽統計平均，肉鴨飼養集中在雲林、屏東、彰化",
+   "source_ids": "380",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/files/topics/3007/A02_2.pdf",
+   "evidence_ref": "/workspace/jiangmuya/research/ep37.md"
+  },
+  {
+   "id": 11,
+   "crop_key": "goat",
+   "regions": "彰化縣、臺南市、屏東縣、雲林縣",
+   "claim": "2025 年羊屠宰頭數以彰化縣 9,020 頭、臺南市 7,918 頭較高，其次屏東縣 4,679、雲林縣；羊肉國內生產 1.2 千公噸，進口 24.9 千公噸",
+   "source_ids": "419,117",
+   "source_dedup_keys": "url:https://agrstat.moa.gov.tw/moasdweb/book/Book_File.ashx?chapter_id=1438_6_2|url:https://agrstat.moa.gov.tw/moasdweb/book/Book_File.ashx?chapter_id=1440_42_2",
+   "evidence_ref": "/workspace/yangroulu/research/ep45.md"
+  },
+  {
+   "id": 12,
+   "crop_key": "oyster",
+   "regions": "嘉義縣、臺南市、雲林縣、澎湖縣、彰化縣",
+   "claim": "2025 年牡蠣產量合計 14,249.06 公噸：嘉義縣 6,141.0、臺南市 4,062.5、雲林縣 1,628.0、澎湖縣 1,387.9、彰化縣 640.7",
+   "source_ids": "107,798",
+   "source_dedup_keys": "url:https://fa.gov.tw/view.php?id=31&theme=FS_AR|url:https://fa.gov.tw",
+   "evidence_ref": "/workspace/mianxian/research/sources.md"
+  },
+  {
+   "id": 13,
+   "crop_key": "milkfish",
+   "regions": "臺南市、高雄市、嘉義縣",
+   "claim": "主要養殖於雲林縣以南；臺南市有「虱目魚故鄉」之稱，養殖面積、產量、產值居全臺之冠",
+   "source_ids": "1109",
+   "source_dedup_keys": "title:3266296ea5c5e3d2",
+   "evidence_ref": "/workspace/shimuyuzhou/research/src/fae_119974.txt"
+  },
+  {
+   "id": 14,
+   "crop_key": "eel",
+   "regions": "",
+   "claim": "野生田鱔變少，現今鱔魚多靠進口；進口活鱔魚產地包括中國大陸與越南。資料庫內沒有台灣產區的說法",
+   "source_ids": "902,901",
+   "source_dedup_keys": "url:https://chinatimes.com/newspapers/20210131000441-260107|url:https://data.zhupiter.com/oddt/21072815/活鱔魚",
+   "evidence_ref": "/workspace/shanyuyimian/research/sources.md"
+  },
+  {
+   "id": 15,
+   "crop_key": "shallot",
+   "regions": "臺南市、雲林縣、嘉義縣",
+   "claim": "民國 110–112 年平均，臺南市紅蔥頭栽培面積 964 公頃，其次雲林縣 67 公頃、嘉義縣 32 公頃；主要產區在臺南七股、安南、北門、學甲。另一組 107–109 年數字：臺南約 88%",
+   "source_ids": "152,530",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/map/food_item.php?id=408&type=AS02|url:https://fae.moa.gov.tw/map/food_item.php?id=408&type=AS03",
+   "evidence_ref": "/workspace/lurou_research.md"
+  },
+  {
+   "id": 16,
+   "crop_key": "scallion",
+   "regions": "彰化縣、雲林縣、宜蘭縣、臺中市、高雄市",
+   "claim": "109–111 年平均青蔥栽植面積及產量最高的縣市；日蔥以宜蘭縣為主要產區，北蔥以雲林縣、彰化縣為主要產地",
+   "source_ids": "1378",
+   "source_dedup_keys": "title:ca129320614e1bf4",
+   "evidence_ref": "/workspace/danbing/scripts/ep138_v1.md"
+  },
+  {
+   "id": 17,
+   "crop_key": "shiitake",
+   "regions": "臺中新社",
+   "claim": "台中新社是主要產地，國產香菇約每 2 顆有 1 顆來自新社，國產乾香菇約八成來自新社",
+   "source_ids": "155",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/map/food_item.php?local_id=179&type=AS02",
+   "evidence_ref": "/workspace/youfan/research/ep32.md"
+  },
+  {
+   "id": 18,
+   "crop_key": "driedshrimp",
+   "regions": "宜蘭南方澳",
+   "claim": "南方澳金鉤蝦",
+   "source_ids": "157",
+   "source_dedup_keys": "url:https://newsmarket.com.tw/blog/243317",
+   "evidence_ref": "/workspace/youfan/research"
+  },
+  {
+   "id": 19,
+   "crop_key": "duckegg",
+   "regions": "屏東縣、彰化縣、臺南市",
+   "claim": "前三大產區屏東縣 47.85%、彰化縣 31.82%、臺南市 9.57%",
+   "source_ids": "670",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/map/food_item.php?id=374&type=AS03",
+   "evidence_ref": "/workspace/yimian/research/sources.md"
+  },
+  {
+   "id": 20,
+   "crop_key": "egg",
+   "regions": "彰化縣、屏東縣、臺南市、嘉義縣、雲林縣",
+   "claim": "114 年第 3 季蛋雞 2,226 戶、46,684,254 隻，集中在彰化、屏東、台南、嘉義、雲林",
+   "source_ids": "1383",
+   "source_dedup_keys": "title:426a68b187e689ee",
+   "evidence_ref": "/workspace/danbing/research"
+  },
+  {
+   "id": 21,
+   "crop_key": "sesame",
+   "regions": "臺南市",
+   "claim": "國產胡麻主要產區集中於臺南市西港、善化、安定、將軍、佳里等地；國內主要胡麻種子原料及胡麻油以進口為主",
+   "source_ids": "378,690",
+   "source_dedup_keys": "url:https://book.tndais.gov.tw/Magazine/mag115/115-1.pdf|url:https://afa.gov.tw/tnfd/index.php?article_id=21907&code=list&flag=detail&ids=3372",
+   "evidence_ref": "/workspace/mayouji/research/ep47.md"
+  },
+  {
+   "id": 22,
+   "crop_key": "wheat",
+   "regions": "",
+   "claim": "台灣小麥高度依賴進口；USDA FAS 2024 年報告預估 2024/25 進口約 140 萬公噸。台中 36 號是台灣的中筋小麥品種",
+   "source_ids": "675,1575",
+   "source_dedup_keys": "url:https://fas.usda.gov/data/gain/2024/04/taiwan-grain-and-feed-annual|title:b41b0c9e2b2a90d1",
+   "evidence_ref": "/workspace/yimian/research/sources.md"
+  },
+  {
+   "id": 23,
+   "crop_key": "sweetpotato",
+   "regions": "雲林縣、彰化縣、臺南市",
+   "claim": "甘藷栽培遍及各縣市，以中南部雲林、台南、屏東、高雄及嘉義較多；2025 年以雲林縣、彰化縣、台南市栽培面積較廣",
+   "source_ids": "958",
+   "source_dedup_keys": "url:https://kmweb.moa.gov.tw/subject/subject.php?id=19315",
+   "evidence_ref": "/workspace/rouyuan/research/src/kmweb_sweetpotato.txt"
+  },
+  {
+   "id": 24,
+   "crop_key": "bamboo",
+   "regions": "嘉義大埔、臺南新化、南化、關廟、龍崎、歸仁、白河",
+   "claim": "南部地區竹筍種植面積 11,000 公頃占全台 40%；麻竹筍主要分布嘉義大埔、臺南新化及南化，綠竹筍主要分布台南關廟、龍崎、歸仁、白河",
+   "source_ids": "975",
+   "source_dedup_keys": "url:https://afa.gov.tw/tnfd/index.php?article_id=21541&code=list&flag=detail&ids=3371",
+   "evidence_ref": "/workspace/rouyuan/scripts/ep119_v1.md"
+  },
+  {
+   "id": 25,
+   "crop_key": "soybean",
+   "regions": "屏東縣、臺南市、花蓮縣、桃園市、雲林縣",
+   "claim": "109–111 年平均大豆面積：屏東 800 公頃、臺南 717、花蓮 551、桃園 344、雲林 310",
+   "source_ids": "1203",
+   "source_dedup_keys": "title:f3242f8d62903b5a",
+   "evidence_ref": "/workspace/douhua/scripts/fact_check_v1.md"
+  },
+  {
+   "id": 26,
+   "crop_key": "peanut",
+   "regions": "雲林縣",
+   "claim": "雲林縣種植面積最廣，約占全台種植面積四分之三，本土年產量約 5 萬公噸",
+   "source_ids": "1239,1686",
+   "source_dedup_keys": "title:e3503fca8490a546|title:6fb909ef9e074953",
+   "evidence_ref": "/workspace/douhua/scripts/fact_check_v1.md"
+  },
+  {
+   "id": 27,
+   "crop_key": "cabbage",
+   "regions": "雲林縣、彰化縣、宜蘭縣、南投縣、臺中市",
+   "claim": "平地產區集中雲林、彰化；高冷地在宜蘭、南投、臺中山區",
+   "source_ids": "1683",
+   "source_dedup_keys": "title:1eb3f08bbb3c9ab8",
+   "evidence_ref": "/workspace/runbing/research/sources.md"
+  },
+  {
+   "id": 28,
+   "crop_key": "lotus",
+   "regions": "臺南白河",
+   "claim": "白河蓮種植面積從最盛時期 460 公頃降到每年平均約 200 公頃",
+   "source_ids": "340,339",
+   "source_dedup_keys": "title:7a35b214742c9962|title:5ddd667d65975bef",
+   "evidence_ref": "/workspace/sishentang/research/sources.md"
+  },
+  {
+   "id": 29,
+   "crop_key": "yam",
+   "regions": "南投縣、彰化縣",
+   "claim": "民國 109–111 年山藥平均栽培面積 461 公頃，南投與彰化約占全國 87%",
+   "source_ids": "341",
+   "source_dedup_keys": "title:8409e657f6a34030",
+   "evidence_ref": "/workspace/sishentang/research/sources.md"
+  },
+  {
+   "id": 30,
+   "crop_key": "jobs_tears",
+   "regions": "彰化縣、嘉義縣、臺中市",
+   "claim": "同期薏苡種植面積比例彰化 38%、嘉義 30%、臺中 16%；台灣九成消費量由泰國進口",
+   "source_ids": "345,320",
+   "source_dedup_keys": "title:ef781d493882bbda|title:ddb8c5eaee4ee0a2",
+   "evidence_ref": "/workspace/sishentang/research/sources.md"
+  },
+  {
+   "id": 31,
+   "crop_key": "ginger",
+   "regions": "南投縣、臺東縣、嘉義縣",
+   "claim": "主要栽培品種廣東薑，主產地南投、臺東及嘉義",
+   "source_ids": "382",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/theme_data.php?id=4483&sub_theme=knowledge&theme=topics",
+   "evidence_ref": "/workspace/jiangmuya/research/ep37.md"
+  },
+  {
+   "id": 32,
+   "crop_key": "danggui",
+   "regions": "花蓮縣",
+   "claim": "花蓮區農業改良場輔導東部當歸栽培；同文寫臺灣中藥材多仰賴進口",
+   "source_ids": "816",
+   "source_dedup_keys": "url:https://hdares.gov.tw/theme_data.php?id=10130&sub_theme=agri&theme=news",
+   "evidence_ref": "/workspace/dangguiyamianxian/research/src/hdares_danggui.txt"
+  },
+  {
+   "id": 33,
+   "crop_key": "mustard",
+   "regions": "雲林大埤",
+   "claim": "臺南區農業專訊（1992）：大埤鄉芥菜產量全省第一，有「酸菜王國」之稱",
+   "source_ids": "1591",
+   "source_dedup_keys": "title:ce6b3dca5da64bd2",
+   "evidence_ref": "/workspace/guabao/research/sources.md"
+  },
+  {
+   "id": 34,
+   "crop_key": "radish",
+   "regions": "高雄美濃、屏東恆春、臺中清水",
+   "claim": "曬菜脯的景象在高雄美濃、屏東恆春或臺中清水等地方還看得到；美濃有傳統菜脯",
+   "source_ids": "1490",
+   "source_dedup_keys": "title:364d5636011266dd",
+   "evidence_ref": "/workspace/fantuan/research/src/fae_luobo.txt"
+  },
+  {
+   "id": 35,
+   "crop_key": "soy_sauce",
+   "regions": "雲林西螺",
+   "claim": "雲林西螺是以黑豆釀造蔭油的重要產地",
+   "source_ids": "",
+   "source_dedup_keys": "",
+   "evidence_ref": "/workspace/lurou_research.md"
+  }
+ ],
+ "dish_region": [
+  {
+   "dish_slug": "lurou",
+   "regions": "全台；名稱南北不同",
+   "claim": "中北部的滷肉飯是碎肉滷汁淋飯，南部叫肉燥飯；南部的滷肉飯是整塊滷五花肉",
+   "source_ids": "1,4,5",
+   "source_dedup_keys": "title:e07ee0bcea1437a9|title:d51b306bc3c631d0|title:0be198b6961b758b",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "beefnoodle",
+   "regions": "臺北、眷村",
+   "claim": "牛肉麵與臺北、眷村的連結",
+   "source_ids": "23,26,28",
+   "source_dedup_keys": "url:https://tbnf.com.tw/m_know.htm|url:https://guide.michelin.com/tw/zh_TW/article/features/Taiwanese-beef-noodles|url:https://ntl.edu.tw/wSite/public/Attachment/431416484068.pdf",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "wanguo",
+   "regions": "臺南麻豆；南北做法不同",
+   "claim": "麻豆碗粿；南北碗粿做法大不同",
+   "source_ids": "70,83,78,92",
+   "source_dedup_keys": "url:https://ndltd.ncl.edu.tw/r/ru3f74|url:https://smiletaiwan.cw.com.tw/article/559|url:https://opinion.cw.com.tw/blog/profile/194/article/12780|url:https://tw.news.yahoo.com/%E5%8D%97%E5%8C%97%E7%A2%97%E7%B2%BF-%E5%81%9A%E6%B3%95%E5%A4%A7%E4%B8%8D%E5%90%8C-160000302.html",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "oajian",
+   "regions": "全台夜市；南北配菜不同",
+   "claim": "南部蚵仔煎放豆芽，北部加小白菜",
+   "source_ids": "121",
+   "source_dedup_keys": "url:https://city.gvm.com.tw/article/106824",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "youfan",
+   "regions": "全台彌月習俗",
+   "claim": "彌月油飯",
+   "source_ids": "173,176",
+   "source_dedup_keys": "url:https://ws.moi.gov.tw/001/Upload/OldFile/dca/%E7%8F%BE%E4%BB%A3%E5%9C%8B%E6%B0%91%E7%94%9F%E8%82%B2%E7%A6%AE.pdf|url:https://ntpc.gov.tw/ch/home.jsp?dataserno=01b502eb38c501f866d1c2d853d540d1&id=e8ca970cde5c00e1",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "qiezaimian",
+   "regions": "新北蘆洲；台南為擔仔麵",
+   "claim": "切仔麵出自蘆洲；台南有擔仔麵、蘆洲有切仔麵",
+   "source_ids": "198,210,212,238",
+   "source_dedup_keys": "url:https://foodnext.net/life/culture/paper/5739655154|url:https://nas01.lcps.ntpc.edu.tw/~cyberfair/2016/1-2.htm|url:https://geogdaily.wixsite.com/twgeog/post/chhekami|url:https://alive.businessweekly.com.tw/single/Index/ARTL000037225",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "sishentang",
+   "regions": "",
+   "claim": "資料庫內沒有明確指出四神湯代表地區的來源",
+   "source_ids": "",
+   "source_dedup_keys": "",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "jiangmuya",
+   "regions": "全台冬令進補",
+   "claim": "薑母鴨與立冬補冬",
+   "source_ids": "374,375",
+   "source_dedup_keys": "url:https://fae.moa.gov.tw/theme_data.php?id=28&sub_theme=knowledge&theme=topics|url:https://th.gov.tw/Epaper_Content/237/8484",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "yangroulu",
+   "regions": "彰化溪湖",
+   "claim": "溪湖羊肉爐",
+   "source_ids": "413",
+   "source_dedup_keys": "url:https://taih.ntnu.edu.tw/wp-content/uploads/2020/06/%E5%BC%B5%E7%B4%A0%E7%8E%A2%EF%BC%8C%E3%80%88%E5%9C%B0%E6%96%B9%E7%BE%8E%E9%A3%9F%E8%88%87%E8%87%BA%E7%81%A3%E8%82%89%E5%93%81%E5%B8%82%E5%A0%B4%E7%9A%84%E4%BE%9B%E9%9C%80%E9%97%9C%E4%BF%82-%E6%BA%AA%E6%B9%96%E7%BE%8A%E8%82%89%E7%88%90%E3%80%89%E3%80%8A%E5%B8%AB%E5%A4%A7%E8%87%BA%E7%81%A3%E5%8F%B2%E5%AD%B8%E5%A0%B1%E3%80%8B5%EF%BC%882012.12%EF%BC%89%EF%BC%8C%E9%A0%81-41-70%E3%80%82.pdf",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "mayouji",
+   "regions": "全台；坐月子與補冬",
+   "claim": "麻油雞與產後、冬令進補",
+   "source_ids": "421,375",
+   "source_dedup_keys": "url:https://cgmh.org.tw/cgmn/category.asp?id_seq=2006013|url:https://th.gov.tw/Epaper_Content/237/8484",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "tangyuan",
+   "regions": "全台冬至；南北口味不同",
+   "claim": "北部愛煮鹹、南部喜甜",
+   "source_ids": "487",
+   "source_dedup_keys": "url:https://setn.com/news/474381",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "migao",
+   "regions": "臺南；高雄、嘉義口味不同",
+   "claim": "米糕栫登錄台南文資；高雄米糕加肉鬆、嘉義散米糕",
+   "source_ids": "505,510",
+   "source_dedup_keys": "url:https://cna.com.tw/news/acul/202607080054.aspx|url:https://news.cts.com.tw/cts/life/202503/202503142448290.html",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "jiroufan",
+   "regions": "嘉義",
+   "claim": "嘉義火雞肉飯",
+   "source_ids": "525,536",
+   "source_dedup_keys": "url:https://zh.wikipedia.org/zh-hant/嘉義火雞肉飯|url:https://chiayi.gov.tw/News_Content.aspx?n=455&s=857330&sms=9150",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "chaomifen",
+   "regions": "新竹；埔里",
+   "claim": "新竹米粉；新竹和埔里米粉的不同",
+   "source_ids": "549,558",
+   "source_dedup_keys": "url:https://tcmb.culture.tw/zh-tw/detail?id=147076&indexCode=Culture_Object|url:https://foodnext.net/science/machining/paper/5098316027",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "mitaimu",
+   "regions": "宜蘭、臺東、客家地區",
+   "claim": "宜蘭市南館市場米苔目；臺東米苔目；客家米苔目",
+   "source_ids": "589,597,590",
+   "source_dedup_keys": "url:https://tcmb.culture.tw/zh-tw/detail?id=162445&indexCode=Culture_Place|url:https://zztaitung.com/5511/book|url:https://tcmb.culture.tw/zh-tw/detail?id=666198&indexCode=Culture_Invisible",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "bantiao",
+   "regions": "新竹新埔、高雄美濃、苗栗",
+   "claim": "北新埔、南美濃",
+   "source_ids": "619,622,623",
+   "source_dedup_keys": "url:https://hakka-portal.ntpc.gov.tw/article/新埔客家粄條17042153888894328|url:https://nit.immigration.gov.tw/Multicultural/Detail/b8727ef6-fd20-40f6-991b-a5cc7a03ab4e|url:https://food.ltn.com.tw/article/4344",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "yimian",
+   "regions": "臺南鹽水；南投",
+   "claim": "鹽水意麵；南投意麵",
+   "source_ids": "650,661",
+   "source_dedup_keys": "url:https://cna.com.tw/news/aloc/202204150163.aspx|url:https://rti.org.tw/news?pid=128562&uid=3",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "majiangmian",
+   "regions": "",
+   "claim": "資料庫內沒有明確指出麻醬麵代表地區的來源",
+   "source_ids": "",
+   "source_dedup_keys": "",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "mianxian",
+   "regions": "南北不同；彰化鹿港手工麵線",
+   "claim": "南北麵線大不同；鹿港手工麵線",
+   "source_ids": "759,758",
+   "source_dedup_keys": "url:https://setn.com/news/1502734|url:https://peopo.org/news/413237",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "dangguiyamianxian",
+   "regions": "宜蘭、雲林斗南",
+   "claim": "宜蘭養鴨；雲林斗南當歸鴨肉麵線",
+   "source_ids": "807,843",
+   "source_dedup_keys": "url:https://ilanduck.com|url:https://blog.udn.com/gowhere369/68430239",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "guoshaoyimian",
+   "regions": "臺南、高雄岡山",
+   "claim": "台南鍋燒意麵；高雄岡山鍋燒麵街",
+   "source_ids": "888,890,891",
+   "source_dedup_keys": "url:https://travel.ettoday.net/article/2012121.htm|url:https://news.cts.com.tw/cts/life/202312/202312182265336.html|url:https://house.ettoday.net/news/2645485",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "shanyuyimian",
+   "regions": "臺南、嘉南平原",
+   "claim": "台南鱔魚意麵",
+   "source_ids": "898,906",
+   "source_dedup_keys": "url:https://mirrormedia.mg/story/20190805food001|url:https://taiwan.md/food/鱔魚意麵",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "rouyuan",
+   "regions": "彰化北斗；南蒸北炸；屏東清蒸",
+   "claim": "北斗肉圓；彰化以北多用油炸、以南多為炊蒸",
+   "source_ids": "943,967,970",
+   "source_dedup_keys": "url:https://tcmb.culture.tw/zh-tw/detail?id=478153&indexCode=Culture_Place|url:https://news.cts.com.tw/cts/life/202409/202409092374143.html|url:https://uptogo.com.tw/美食/蒸肉圓是哪裡的？",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "paigufan",
+   "regions": "",
+   "claim": "排骨飯以鐵路便當為脈絡，資料庫內沒有單一代表產地",
+   "source_ids": "1042",
+   "source_dedup_keys": "url:https://taiwan.md/food/%E5%8F%B0%E7%81%A3%E9%90%B5%E8%B7%AF%E4%BE%BF%E7%95%B6",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "shimuyuzhou",
+   "regions": "臺南",
+   "claim": "台南早餐虱目魚肚粥",
+   "source_ids": "1123",
+   "source_dedup_keys": "title:b3c8ef8b4b4b9e62",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "douhua",
+   "regions": "",
+   "claim": "資料庫內沒有明確指出豆花代表地區的來源",
+   "source_ids": "",
+   "source_dedup_keys": "",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "choudoufu",
+   "regions": "新北深坑",
+   "claim": "深坑臭豆腐",
+   "source_ids": "1250,1255",
+   "source_dedup_keys": "url:https://zh.wikipedia.org/zh-tw/深坑豆腐|url:https://peopo.org/news/369117",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "doujiangshaobing",
+   "regions": "",
+   "claim": "早餐店常見品項，資料庫內沒有單一代表地區",
+   "source_ids": "",
+   "source_dedup_keys": "",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "danbing",
+   "regions": "",
+   "claim": "早餐店常見品項，資料庫內沒有單一代表地區",
+   "source_ids": "",
+   "source_dedup_keys": "",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "fantuan",
+   "regions": "宜蘭等地方差異",
+   "claim": "宜蘭飯糰",
+   "source_ids": "1497",
+   "source_dedup_keys": "title:08696a627a7d538e",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "guabao",
+   "regions": "",
+   "claim": "尾牙習俗，資料庫內沒有單一代表地區",
+   "source_ids": "1567",
+   "source_dedup_keys": "title:fe998607d4c9c461",
+   "evidence_ref": ""
+  },
+  {
+   "dish_slug": "runbing",
+   "regions": "清明；北部稱潤餅、南部稱春捲",
+   "claim": "北部稱潤餅南部稱春捲；基隆配料",
+   "source_ids": "1661,1660",
+   "source_dedup_keys": "title:f85028e4c6813170|title:bd91985d51ede6cb",
+   "evidence_ref": ""
+  }
+ ]
+}

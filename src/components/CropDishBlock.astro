@@ -1,0 +1,42 @@
+---
+import { cropsForSiteDish } from "../lib/crops.mjs";
+import { englishCrop, englishDishCropNote } from "../lib/crops.mjs";
+
+const { dish, lang = "zh" } = Astro.props;
+const rows = cropsForSiteDish(dish.name);
+const heading = lang === "en" ? "Crops used" : "用到的作物";
+const empty =
+  lang === "en"
+    ? "The crop export has no dish-to-crop rows matched to this dish name."
+    : "作物資料裡沒有與這道菜名稱相符的作物連結。";
+---
+{rows.length > 0 ? (
+  <nav class="crop-block" aria-label={heading}>
+    <h2>{heading}</h2>
+    <ul>
+      {rows.map((row) => {
+        const en = lang === "en" ? englishCrop(row.crop.crop_key) : null;
+        const name = lang === "en" ? en?.name || row.crop.crop_name : row.crop.crop_name;
+        const href = lang === "en" ? row.crop.enPath : row.crop.path;
+        const role = lang === "en" ? (row.role === "主原料" ? "main ingredient" : row.role === "配料" ? "accompaniment" : row.role) : row.role;
+        const translatedNote = lang === "en" ? englishDishCropNote(row.dish_slug, row.crop.crop_key) : "";
+        const note = lang === "en" ? translatedNote || row.note : row.note;
+        return (
+          <li>
+            <a href={href}>{name}</a>
+            <span class="meta">　{role}</span>
+            {note && <span>　{note}</span>}
+            {row.source_ids.length > 0 && (
+              <span class="meta">{lang === "en" ? "Sources" : "來源"} #{row.source_ids.join(lang === "en" ? ", #" : "、#")}</span>
+            )}
+          </li>
+        );
+      })}
+    </ul>
+  </nav>
+) : (
+  <section class="crop-block">
+    <h2>{heading}</h2>
+    <p>{empty}</p>
+  </section>
+)}

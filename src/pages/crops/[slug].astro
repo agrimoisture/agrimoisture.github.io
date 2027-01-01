@@ -1,0 +1,100 @@
+---
+import Base from "../../layouts/Base.astro";
+import { loadCrops } from "../../lib/crops.mjs";
+import { loadSite } from "../../lib/content.mjs";
+import { absoluteUrl, resolveSiteUrl } from "../../lib/site-url.mjs";
+
+export function getStaticPaths() {
+  return loadCrops().map((crop) => ({ params: { slug: crop.slug }, props: { crop } }));
+}
+
+const { crop } = Astro.props;
+const site = loadSite();
+const path = crop.path;
+const title = `${crop.crop_name}｜${site.encyclopedia_name}`;
+const regionBits = crop.regions.map((region) => region.regions).filter(Boolean);
+const description = regionBits.length
+  ? `${crop.crop_name}：本站百科中用到它的菜色，以及資料所載的台灣產區（${regionBits.join("；")}）。`
+  : `${crop.crop_name}：本站百科中用到它的菜色。資料庫內無台灣產區地名。`;
+const siteUrl = resolveSiteUrl({
+  allowLocalFallback: import.meta.env.DEV || process.env.SITE_URL_ALLOW_LOCAL === "1",
+});
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: crop.crop_name,
+  description,
+  inLanguage: "zh-Hant-TW",
+  dateModified: "2027-01-01",
+  mainEntityOfPage: absoluteUrl(siteUrl, path),
+  author: { "@type": "Organization", name: site.show_name },
+  publisher: { "@type": "Organization", name: site.show_name },
+  about: {
+    "@type": "Thing",
+    name: crop.crop_name,
+    alternateName: crop.aliases,
+  },
+};
+---
+<Base title={title} description={description} path={path} type="article" jsonLd={jsonLd} modified="2027-01-01">
+  <nav class="breadcrumb" aria-label="Breadcrumbs">
+    <ol>
+      <li><a href="/">首頁</a></li>
+      <li><a href="/crops/">作物</a></li>
+      <li><a href={path} aria-current="page">{crop.crop_name}</a></li>
+    </ol>
+  </nav>
+  <article>
+    <h1>{title}</h1>
+    {crop.aliases.length > 0 && <p class="meta">別名：{crop.aliases.join("、")}</p>}
+
+    <h2>本站百科用到的菜色</h2>
+    {crop.siteLinks.length > 0 ? (
+      <ul>
+        {crop.siteLinks.map((link) => (
+          <li>
+            <a href={`/dishes/${link.siteDish.slug}/`}>{link.siteDish.name}</a>
+            <span class="meta">　{link.role}</span>
+            {link.note && <span>　{link.note}</span>}
+            {link.source_ids.length > 0 && <span class="meta">　來源 #{link.source_ids.join("、#")}</span>}
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <p>目前本站百科頁沒有與資料庫菜名相符、且用到這項作物的菜色。</p>
+    )}
+
+    {crop.otherLinks.length > 0 && (
+      <>
+        <h2>資料庫中其他菜色</h2>
+        <p>下列菜名出現在作物資料中，但本站尚未有對應百科頁，因此不提供連結。</p>
+        <ul>
+          {crop.otherLinks.map((link) => (
+            <li>
+              {link.dish_name}
+              <span class="meta">　{link.role}</span>
+              {link.note && <span>　{link.note}</span>}
+              {link.source_ids.length > 0 && <span class="meta">　來源 #{link.source_ids.join("、#")}</span>}
+            </li>
+          ))}
+        </ul>
+      </>
+    )}
+
+    <h2>台灣產區</h2>
+    {crop.regions.length > 0 ? (
+      <ul>
+        {crop.regions.map((region) => (
+          <li>
+            {region.regions ? <strong>{region.regions}</strong> : <strong>資料庫內無台灣產區地名</strong>}
+            {region.claim && <span>　{region.claim}</span>}
+            {region.source_ids.length > 0 && <span class="meta">　來源 #{region.source_ids.join("、#")}</span>}
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <p>資料庫內無台灣產區說法。</p>
+    )}
+  </article>
+</Base>
