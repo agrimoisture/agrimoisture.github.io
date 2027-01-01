@@ -1,0 +1,75 @@
+---
+import Base from "../../../layouts/Base.astro";
+import CropDishBlock from "../../../components/CropDishBlock.astro";
+import { loadEnglishDishes, loadEnglishSite, loadSite } from "../../../lib/content.mjs";
+import { renderMarkdown } from "../../../lib/render.mjs";
+import { absoluteUrl, resolveSiteUrl } from "../../../lib/site-url.mjs";
+
+export function getStaticPaths() {
+  return loadEnglishDishes().map((dish) => ({ params: { slug: dish.slug }, props: { dish } }));
+}
+
+const { dish } = Astro.props;
+const site = loadSite();
+const en = loadEnglishSite();
+const html = renderMarkdown(dish.markdown.body);
+const path = `/en/dishes/${dish.slug}/`;
+const title = `${dish.title} | ${en.encyclopedia_name}`;
+const siteUrl = resolveSiteUrl({
+  allowLocalFallback: import.meta.env.DEV || process.env.SITE_URL_ALLOW_LOCAL === "1",
+});
+const otherDishes = loadEnglishDishes().filter((item) => item.slug !== dish.slug);
+const image = `/${dish.image}`;
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: dish.title,
+  description: dish.description,
+  inLanguage: "en",
+  dateModified: dish.updated,
+  image: absoluteUrl(siteUrl, image),
+  mainEntityOfPage: absoluteUrl(siteUrl, path),
+  author: {
+    "@type": "Organization",
+    name: site.show_name,
+  },
+  publisher: {
+    "@type": "Organization",
+    name: site.show_name,
+  },
+};
+---
+<Base
+  title={title}
+  description={dish.description}
+  path={path}
+  image={image}
+  imageAlt={`${dish.title} encyclopedia cover`}
+  type="article"
+  jsonLd={jsonLd}
+  modified={dish.updated}
+>
+  <nav class="breadcrumb" aria-label="Breadcrumbs">
+    <ol>
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/dishes/">Dishes</a></li>
+      <li><a href={path} aria-current="page">{dish.title}</a></li>
+    </ol>
+  </nav>
+  <article>
+    <h1>{title}</h1>
+    <p class="meta">Updated {dish.updated}</p>
+    <img class="cover" src={image} alt={`${dish.title} encyclopedia cover`} width="1200" height="1200" fetchpriority="high" />
+    <div class="article-body" set:html={html} />
+    <CropDishBlock dish={dish} lang="en" />
+    <nav aria-label="Other dishes">
+      <h2>Other dishes</h2>
+      <ul>
+        {otherDishes.map((item) => (
+          <li><a href={`/en/dishes/${item.slug}/`}>{item.title}</a></li>
+        ))}
+      </ul>
+    </nav>
+  </article>
+</Base>

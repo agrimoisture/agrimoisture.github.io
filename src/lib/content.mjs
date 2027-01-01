@@ -81,6 +81,30 @@ export function loadDishes() {
   });
 }
 
+export function loadEnglishDishes() {
+  const dishes = loadDishes();
+  const files = readMarkdownDir("en/dishes");
+  const bySlug = new Map(files.map((item) => [item.data.slug, item]));
+  return dishes.map((dish) => {
+    const file = bySlug.get(dish.slug);
+    if (!file) throw new Error(`Missing en/dishes/${dish.slug}.md`);
+    return {
+      ...dish,
+      ...file.data,
+      image: dish.image,
+      markdown: file,
+    };
+  });
+}
+
+export function loadEnglishEpisodes() {
+  return JSON.parse(readFileSync(join(contentRoot, "en/episodes.json"), "utf8"));
+}
+
+export function loadEnglishSite() {
+  return JSON.parse(readFileSync(join(contentRoot, "en/site.json"), "utf8"));
+}
+
 export function loadTopics() {
   const site = loadSite();
   const files = readMarkdownDir("topics");
@@ -123,6 +147,7 @@ export function latestContentDate() {
     ...loadDishes().map((dish) => dish.updated),
     ...loadTopics().map((topic) => topic.updated),
     ...loadEpisodes().map((episode) => episode.release_date),
+    "2027-01-01",
   ].filter(Boolean);
   return dates.sort().at(-1);
 }

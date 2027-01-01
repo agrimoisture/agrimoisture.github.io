@@ -1,0 +1,60 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { englishCrop, loadCrops } from "../../../lib/crops.mjs";
+import { loadEnglishSite } from "../../../lib/content.mjs";
+import { absoluteUrl, resolveSiteUrl } from "../../../lib/site-url.mjs";
+
+const en = loadEnglishSite();
+const crops = loadCrops();
+const title = `Crops | ${en.encyclopedia_name}`;
+const description = en.crops_index_description;
+const siteUrl = resolveSiteUrl({
+  allowLocalFallback: import.meta.env.DEV || process.env.SITE_URL_ALLOW_LOCAL === "1",
+});
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: title,
+  description,
+  inLanguage: "en",
+  url: absoluteUrl(siteUrl, "/en/crops/"),
+  mainEntity: {
+    "@type": "ItemList",
+    numberOfItems: crops.length,
+    itemListElement: crops.map((crop, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: englishCrop(crop.crop_key)?.name || crop.crop_name,
+      url: absoluteUrl(siteUrl, crop.enPath),
+    })),
+  },
+};
+---
+<Base title={title} description={description} path="/en/crops/" jsonLd={jsonLd}>
+  <div class="index-page">
+  <nav class="breadcrumb" aria-label="Breadcrumbs">
+    <ol>
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/crops/" aria-current="page">Crops</a></li>
+    </ol>
+  </nav>
+  <h1>{title}</h1>
+  <p class="lede">{en.crops_index_lede}</p>
+  <ul class="episode-list">
+    {crops.map((crop) => {
+      const translated = englishCrop(crop.crop_key);
+      return (
+        <li>
+          <a href={crop.enPath}>{translated?.name || crop.crop_name}</a>
+          <p class="meta">
+            {crop.siteLinks.length} encyclopedia dish{crop.siteLinks.length === 1 ? "" : "es"} on this site
+            {crop.regions.some((region) => region.regions)
+              ? `　${crop.regions.filter((region) => region.regions).length} production-region record${crop.regions.filter((region) => region.regions).length === 1 ? "" : "s"}`
+              : "　No Taiwanese production-region place name in the database"}
+          </p>
+        </li>
+      );
+    })}
+  </ul>
+  </div>
+</Base>

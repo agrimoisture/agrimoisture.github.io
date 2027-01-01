@@ -7,6 +7,7 @@ import {
   loadEpisodes,
   loadTopics,
 } from "../src/lib/content.mjs";
+import { loadCrops } from "../src/lib/crops.mjs";
 import { absoluteUrl, readSiteConfig, resolveSiteUrl } from "../src/lib/site-url.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -22,9 +23,17 @@ const pages = [
   { path: "/dishes/", lastmod: latest },
   { path: "/topics/", lastmod: latest },
   { path: "/about/", lastmod: latest },
+  { path: "/crops/", lastmod: latest },
+  { path: "/en/", lastmod: latest },
+  { path: "/en/episodes/", lastmod: latest },
+  { path: "/en/dishes/", lastmod: latest },
+  { path: "/en/crops/", lastmod: latest },
   ...loadEpisodes().map((episode) => ({ path: episode.path, lastmod: episode.release_date })),
   ...loadDishes().map((dish) => ({ path: `/dishes/${dish.slug}/`, lastmod: dish.updated })),
+  ...loadDishes().map((dish) => ({ path: `/en/dishes/${dish.slug}/`, lastmod: dish.updated })),
   ...loadTopics().map((topic) => ({ path: `/topics/${topic.slug}/`, lastmod: topic.updated })),
+  ...loadCrops().map((crop) => ({ path: crop.path, lastmod: latest })),
+  ...loadCrops().map((crop) => ({ path: crop.enPath, lastmod: latest })),
 ];
 
 const robots = `User-agent: Googlebot

@@ -1,5 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
+import CropDishBlock from "../../components/CropDishBlock.astro";
 import { loadDishes, loadSite, loadTopics } from "../../lib/content.mjs";
 import { renderMarkdown } from "../../lib/render.mjs";
 import { absoluteUrl, resolveSiteUrl } from "../../lib/site-url.mjs";
@@ -61,6 +62,7 @@ const jsonLd = {
     <p class="meta">更新日期 {dish.updated}</p>
     <img class="cover" src={image} alt={`${dish.name}百科封面`} width="1200" height="1200" fetchpriority="high" />
     <div class="article-body" set:html={html} />
+    <CropDishBlock dish={dish} lang="zh" />
     {topics.length > 0 && (
       <nav aria-label="相關主題">
         <h2>相關主題頁</h2>

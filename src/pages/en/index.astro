@@ -1,0 +1,130 @@
+---
+import Base from "../../layouts/Base.astro";
+import { loadDishes, loadEpisodes, loadEnglishDishes, loadEnglishEpisodes, loadEnglishSite, loadSite } from "../../lib/content.mjs";
+import { absoluteUrl, resolveSiteUrl } from "../../lib/site-url.mjs";
+
+const site = loadSite();
+const en = loadEnglishSite();
+const dishes = loadEnglishDishes();
+const zhDishes = loadDishes();
+const episodes = loadEpisodes().slice().reverse();
+const enEpisodes = loadEnglishEpisodes();
+const latest = episodes.slice(0, 5);
+const siteUrl = resolveSiteUrl({
+  allowLocalFallback: import.meta.env.DEV || process.env.SITE_URL_ALLOW_LOCAL === "1",
+});
+const title = en.encyclopedia_name;
+const description = en.encyclopedia_positioning;
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: site.show_name,
+    url: absoluteUrl(siteUrl, "/en/"),
+    description: en.short_description,
+    logo: absoluteUrl(siteUrl, "/images/show-cover.jpg"),
+    sameAs: [
+      "https://sndn.link/aichiba",
+      "https://open.spotify.com/show/6dPe5RMc4vFbt1i39xZ71d",
+      "https://podcast.kkbox.com/tw/channel/5Xmsli1nIIEb7O-3cS",
+      "https://podcasts.apple.com/tw/podcast/ai%E5%91%B7%E9%A3%BD%E6%B2%92/id6821782327",
+      "https://www.youtube.com/channel/UC7SYwGgMfV7p3HOyX3SDZUw",
+      "https://x.com/AgriMoisture",
+      "https://www.instagram.com/agrimoisture9/",
+    ],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "PodcastSeries",
+    name: site.show_name,
+    description: en.short_description,
+    url: absoluteUrl(siteUrl, "/en/"),
+    inLanguage: "zh-Hant-TW",
+    image: absoluteUrl(siteUrl, "/og.jpg"),
+    webFeed: site.platform_links.rss,
+    publisher: {
+      "@type": "Organization",
+      name: site.show_name,
+      url: absoluteUrl(siteUrl, "/en/"),
+    },
+  },
+];
+---
+<Base title={title} description={description} path="/en/" jsonLd={jsonLd} image="/og.jpg" imageAlt="AI呷飽沒 programme cover: two AI hosts and a bowl of Lu Rou Fan (滷肉飯)">
+  <section class="hero">
+    <img
+      src="/images/show-cover.jpg"
+      alt="AI呷飽沒 programme cover: two AI hosts and a bowl of Lu Rou Fan (滷肉飯)"
+      width="1200"
+      height="1200"
+      fetchpriority="high"
+    />
+    <div>
+      <h1>{en.encyclopedia_name}</h1>
+      <p class="lede">{en.encyclopedia_positioning}</p>
+      <p class="lede">{en.tagline}</p>
+      <p class="lede">{en.short_description}</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Where to listen</h2>
+    <ul class="platform-list">
+      <li><a href={site.platform_links.soundon}>SoundOn</a></li>
+      <li><a href={site.platform_links.spotify}>Spotify</a></li>
+      <li><a href={site.platform_links.kkbox}>KKBOX</a></li>
+      <li><a href={site.platform_links.apple_podcasts}>Apple Podcasts</a></li>
+      <li><a href={site.platform_links.youtube_podcast_playlist}>YouTube</a></li>
+      <li><a href={site.platform_links.rss}>RSS</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Latest episodes</h2>
+    <ul class="episode-list">
+      {latest.map((episode) => {
+        const translated = enEpisodes.episodes.find((item) => item.episode === episode.episode);
+        return (
+          <li>
+            <a href={episode.path}>{translated?.title || episode.title}</a>
+            <p class="meta">{episode.release_date}　{translated?.dish || episode.dish}</p>
+          </li>
+        );
+      })}
+    </ul>
+    <p><a href="/en/episodes/">All {episodes.length} episodes</a></p>
+  </section>
+
+  <section>
+    <h2>{en.encyclopedia_name}</h2>
+    <div class="card-grid">
+      {dishes.map((dish) => {
+        const zh = zhDishes.find((item) => item.slug === dish.slug);
+        return (
+          <article class="card">
+            <a href={`/en/dishes/${dish.slug}/`}>
+              <img
+                src={`/${dish.image}`}
+                alt={`${dish.title} encyclopedia cover`}
+                width="1200"
+                height="1200"
+                loading="lazy"
+              />
+            </a>
+            <h3><a href={`/en/dishes/${dish.slug}/`}>{dish.title}</a></h3>
+            <p class="meta">{dish.description}</p>
+            {zh && <p class="meta" lang="zh-Hant-TW">{zh.name}</p>}
+          </article>
+        );
+      })}
+    </div>
+    <p><a href="/en/dishes/">Dish index</a></p>
+  </section>
+
+  <section>
+    <h2>Crops</h2>
+    <p>Crop pages list ingredients from the research database, encyclopedia dishes on this site, and the Taiwanese production-region records in the data.</p>
+    <p><a href="/en/crops/">Crop index</a></p>
+  </section>
+</Base>

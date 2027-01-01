@@ -1,0 +1,32 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { loadEnglishDishes, loadEnglishSite } from "../../../lib/content.mjs";
+
+const en = loadEnglishSite();
+const dishes = loadEnglishDishes();
+const title = `Taiwanese snack encyclopedia | ${en.encyclopedia_name}`;
+const description = en.dishes_index_description;
+---
+<Base title={title} description={description} path="/en/dishes/">
+  <div class="index-page">
+  <nav class="breadcrumb" aria-label="Breadcrumbs">
+    <ol>
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/dishes/" aria-current="page">Dishes</a></li>
+    </ol>
+  </nav>
+  <h1>{title}</h1>
+  <p class="lede">{en.encyclopedia_positioning}</p>
+  <div class="card-grid">
+    {dishes.map((dish) => (
+      <article class="card">
+        <a href={`/en/dishes/${dish.slug}/`}>
+          <img src={`/${dish.image}`} alt={`${dish.title} encyclopedia cover`} width="1200" height="1200" loading="lazy" />
+        </a>
+        <h2><a href={`/en/dishes/${dish.slug}/`}>{dish.title}</a></h2>
+        <p>{dish.description}</p>
+      </article>
+    ))}
+  </div>
+  </div>
+</Base>

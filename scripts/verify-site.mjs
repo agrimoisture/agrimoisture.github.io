@@ -3,9 +3,11 @@ import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   loadDishes,
+  loadEnglishDishes,
   loadEpisodes,
   loadTopics,
 } from "../src/lib/content.mjs";
+import { cropsForSiteDish, loadCrops } from "../src/lib/crops.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dist = join(root, "dist");
@@ -75,7 +77,10 @@ function fail(message) {
 if (!pages.has("/")) fail("Missing homepage HTML");
 
 for (const [path, html] of pages) {
-  if (!html.includes("<html lang=\"zh-Hant-TW\">") && !html.includes("<html lang='zh-Hant-TW'>")) {
+  const english = path === "/en/" || path.startsWith("/en/");
+  if (english) {
+    if (!/lang=["']en["']/.test(html)) fail(`${path}: missing lang=en`);
+  } else if (!html.includes("<html lang=\"zh-Hant-TW\">") && !html.includes("<html lang='zh-Hant-TW'>")) {
     // Astro may emit lang without forcing quote style; check loosely.
     if (!/lang=["']zh-Hant-TW["']/.test(html)) fail(`${path}: missing lang=zh-Hant-TW`);
   }
@@ -171,6 +176,58 @@ for (const dish of loadDishes()) {
     if (other.slug === dish.slug) continue;
     if (!html.includes(`href="/dishes/${other.slug}/"`)) {
       fail(`${path}: missing link to dish ${other.slug}`);
+    }
+  }
+  if (!html.includes("用到的作物")) fail(`${path}: missing 用到的作物 block`);
+  for (const row of cropsForSiteDish(dish.name)) {
+    if (!html.includes(`href="${row.crop.path}"`)) {
+      fail(`${path}: missing crop link ${row.crop.path}`);
+    }
+  }
+  if (!html.includes('hreflang="en"') && !html.includes("hreflang='en'")) {
+    fail(`${path}: missing English hreflang`);
+  }
+}
+
+for (const dish of loadEnglishDishes()) {
+  const path = `/en/dishes/${dish.slug}/`;
+  const html = pages.get(path);
+  if (!html) {
+    fail(`Missing English dish page ${path}`);
+    continue;
+  }
+  if (!html.includes("Crops used")) fail(`${path}: missing Crops used block`);
+  for (const row of cropsForSiteDish(dish.name)) {
+    if (!html.includes(`href="${row.crop.enPath}"`)) {
+      fail(`${path}: missing English crop link ${row.crop.enPath}`);
+    }
+  }
+  if (!html.includes('hreflang="zh-TW"') && !html.includes("hreflang='zh-TW'")) {
+    fail(`${path}: missing zh-TW hreflang`);
+  }
+}
+
+if (!pages.has("/crops/")) fail("Missing crop index /crops/");
+if (!pages.has("/en/crops/")) fail("Missing English crop index /en/crops/");
+if (!pages.has("/en/")) fail("Missing English homepage");
+if (!pages.has("/en/episodes/")) fail("Missing English episode index");
+if (!pages.has("/en/dishes/")) fail("Missing English dish index");
+
+for (const crop of loadCrops()) {
+  const zh = pages.get(crop.path);
+  const en = pages.get(crop.enPath);
+  if (!zh) fail(`Missing crop page ${crop.path}`);
+  if (!en) fail(`Missing English crop page ${crop.enPath}`);
+  if (zh && !zh.includes("台灣產區")) fail(`${crop.path}: missing production-region heading`);
+  if (en && !en.includes("Taiwanese production regions")) {
+    fail(`${crop.enPath}: missing production-region heading`);
+  }
+  for (const link of crop.siteLinks) {
+    if (zh && !zh.includes(`href="/dishes/${link.siteDish.slug}/"`)) {
+      fail(`${crop.path}: missing dish link ${link.siteDish.slug}`);
+    }
+    if (en && !en.includes(`href="/en/dishes/${link.siteDish.slug}/"`)) {
+      fail(`${crop.enPath}: missing English dish link ${link.siteDish.slug}`);
     }
   }
 }
@@ -282,6 +339,18 @@ for (const dish of loadDishes()) {
 }
 for (const episode of loadEpisodes()) {
   if (!sitemap.includes(episode.path)) fail(`sitemap missing ${episode.path}`);
+}
+if (!sitemap.includes("/crops/")) fail("sitemap missing /crops/");
+if (!sitemap.includes("/en/")) fail("sitemap missing /en/");
+if (!sitemap.includes("/en/crops/")) fail("sitemap missing /en/crops/");
+if (!sitemap.includes("/en/dishes/")) fail("sitemap missing /en/dishes/");
+if (!sitemap.includes("/en/episodes/")) fail("sitemap missing /en/episodes/");
+for (const crop of loadCrops()) {
+  if (!sitemap.includes(crop.path)) fail(`sitemap missing ${crop.path}`);
+  if (!sitemap.includes(crop.enPath)) fail(`sitemap missing ${crop.enPath}`);
+}
+for (const dish of loadDishes()) {
+  if (!sitemap.includes(`/en/dishes/${dish.slug}/`)) fail(`sitemap missing English dish ${dish.slug}`);
 }
 
 if (errors.length) {

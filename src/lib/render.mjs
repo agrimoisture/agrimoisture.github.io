@@ -1,5 +1,6 @@
 import { marked } from "marked";
 import { loadDishes, loadEpisodes, loadTopics, episodePath } from "./content.mjs";
+import { loadCropExport, cropPath } from "./crops.mjs";
 
 marked.setOptions({
   gfm: true,
@@ -13,10 +14,22 @@ function knownPaths() {
     "/dishes/",
     "/topics/",
     "/about/",
+    "/crops/",
+    "/en/",
+    "/en/episodes/",
+    "/en/dishes/",
+    "/en/crops/",
   ]);
-  for (const dish of loadDishes()) paths.add(`/dishes/${dish.slug}/`);
+  for (const dish of loadDishes()) {
+    paths.add(`/dishes/${dish.slug}/`);
+    paths.add(`/en/dishes/${dish.slug}/`);
+  }
   for (const topic of loadTopics()) paths.add(`/topics/${topic.slug}/`);
   for (const episode of loadEpisodes()) paths.add(episode.path);
+  for (const crop of loadCropExport().crops) {
+    paths.add(cropPath(crop.crop_key, "zh"));
+    paths.add(cropPath(crop.crop_key, "en"));
+  }
   return paths;
 }
 
@@ -54,7 +67,7 @@ function linkEpisodeItems(markdown) {
 }
 
 function linkCitations(html) {
-  const splitAt = html.search(/<h2[^>]*>\s*參考文獻\s*<\/h2>/);
+  const splitAt = html.search(/<h2[^>]*>\s*(參考文獻|References)\s*<\/h2>/);
   const body = splitAt === -1 ? html : html.slice(0, splitAt);
   const refs = splitAt === -1 ? "" : html.slice(splitAt);
 
@@ -110,7 +123,9 @@ function enhanceTables(html) {
 }
 
 function wrapInference(html) {
-  return html.replace(/【推論】/g, '<span class="inference">【推論】</span>');
+  return html
+    .replace(/【推論】/g, '<span class="inference">【推論】</span>')
+    .replace(/\[Inference\]/g, '<span class="inference">[Inference]</span>');
 }
 
 export function renderMarkdown(markdown) {

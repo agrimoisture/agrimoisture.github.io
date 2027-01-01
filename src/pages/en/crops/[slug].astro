@@ -1,0 +1,127 @@
+---
+import Base from "../../../layouts/Base.astro";
+import {
+  englishCrop,
+  englishDishCropNote,
+  englishRegionClaim,
+  englishRegions,
+  loadCropEnglish,
+  loadCrops,
+} from "../../../lib/crops.mjs";
+import { loadEnglishDishes, loadEnglishSite, loadSite } from "../../../lib/content.mjs";
+import { absoluteUrl, resolveSiteUrl } from "../../../lib/site-url.mjs";
+
+export function getStaticPaths() {
+  return loadCrops().map((crop) => ({ params: { slug: crop.slug }, props: { crop } }));
+}
+
+const { crop } = Astro.props;
+const site = loadSite();
+const en = loadEnglishSite();
+const translated = englishCrop(crop.crop_key);
+const dishes = loadEnglishDishes();
+const path = crop.enPath;
+const cropName = translated?.name || crop.crop_name;
+const title = `${cropName} | ${en.encyclopedia_name}`;
+const regionBits = crop.regions.map((region) => englishRegions(region.regions)).filter(Boolean);
+const description = regionBits.length
+  ? `${cropName}: encyclopedia dishes on this site that use it, and the Taiwanese production regions recorded in the data (${regionBits.join("; ")}).`
+  : `${cropName}: encyclopedia dishes on this site that use it. The database has no Taiwanese production-region place name.`;
+const siteUrl = resolveSiteUrl({
+  allowLocalFallback: import.meta.env.DEV || process.env.SITE_URL_ALLOW_LOCAL === "1",
+});
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: cropName,
+  description,
+  inLanguage: "en",
+  dateModified: "2027-01-01",
+  mainEntityOfPage: absoluteUrl(siteUrl, path),
+  author: { "@type": "Organization", name: site.show_name },
+  publisher: { "@type": "Organization", name: site.show_name },
+  about: {
+    "@type": "Thing",
+    name: cropName,
+    alternateName: translated?.aliases || crop.aliases,
+  },
+};
+
+function dishTitle(siteDish) {
+  return dishes.find((dish) => dish.slug === siteDish.slug)?.title || siteDish.name;
+}
+
+function roleLabel(role) {
+  if (role === "主原料") return "main ingredient";
+  if (role === "配料") return "accompaniment";
+  return role;
+}
+---
+<Base title={title} description={description} path={path} type="article" jsonLd={jsonLd} modified="2027-01-01">
+  <nav class="breadcrumb" aria-label="Breadcrumbs">
+    <ol>
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/crops/">Crops</a></li>
+      <li><a href={path} aria-current="page">{cropName}</a></li>
+    </ol>
+  </nav>
+  <article>
+    <h1>{title}</h1>
+    {(translated?.aliases || crop.aliases).length > 0 && (
+      <p class="meta">Also known as: {(translated?.aliases || crop.aliases).join(", ")}</p>
+    )}
+
+    <h2>Encyclopedia dishes on this site that use it</h2>
+    {crop.siteLinks.length > 0 ? (
+      <ul>
+        {crop.siteLinks.map((link) => (
+          <li>
+            <a href={`/en/dishes/${link.siteDish.slug}/`}>{dishTitle(link.siteDish)}</a>
+            <span class="meta">　{roleLabel(link.role)}</span>
+            {(englishDishCropNote(link.dish_slug, crop.crop_key) || link.note) && (
+              <span>　{englishDishCropNote(link.dish_slug, crop.crop_key) || link.note}</span>
+            )}
+            {link.source_ids.length > 0 && <span class="meta">　Sources #{link.source_ids.join(", #")}</span>}
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <p>No current encyclopedia page on this site matches a database dish name that uses this crop.</p>
+    )}
+
+    {crop.otherLinks.length > 0 && (
+      <>
+        <h2>Other dishes in the database</h2>
+        <p>The following dish names appear in the crop data, but this site does not yet have a matching encyclopedia page, so they are not linked.</p>
+        <ul>
+          {crop.otherLinks.map((link) => (
+            <li>
+              {loadCropEnglish().dishes?.[link.dish_slug] || link.dish_name}
+              <span class="meta">　{roleLabel(link.role)}</span>
+              {(englishDishCropNote(link.dish_slug, crop.crop_key) || link.note) && (
+                <span>　{englishDishCropNote(link.dish_slug, crop.crop_key) || link.note}</span>
+              )}
+              {link.source_ids.length > 0 && <span class="meta">Sources #{link.source_ids.join(", #")}</span>}
+            </li>
+          ))}
+        </ul>
+      </>
+    )}
+
+    <h2>Taiwanese production regions</h2>
+    {crop.regions.length > 0 ? (
+      <ul>
+        {crop.regions.map((region) => (
+          <li>
+            {region.regions ? <strong>{englishRegions(region.regions)}</strong> : <strong>No Taiwanese production-region place name in the database</strong>}
+            {(englishRegionClaim(region.id) || region.claim) && <span>　{englishRegionClaim(region.id) || region.claim}</span>}
+            {region.source_ids.length > 0 && <span class="meta">Sources #{region.source_ids.join(", #")}</span>}
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <p>The database has no statement of a Taiwanese production region.</p>
+    )}
+  </article>
+</Base>
